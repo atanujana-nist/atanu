@@ -379,3 +379,36 @@ blockquote:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(18,
   *, *::before, *::after { transition: none !important; }
 }
 @media print { .progress, .to-top { display: none !important; } }
+
+/* =========================================================
+   Photo fit + gallery popup
+   ========================================================= */
+
+/* Show the whole photo (no cropping) on a soft frame */
+.shot { background: #eef2f7; border: 1px solid var(--rule); }
+.shot img { object-fit: contain; padding: 4px; }
+.shot.main img { padding: 6px; }
+.shot:hover img, .shot:focus-visible img { transform: scale(1.02); }
+.shots .shot.main { aspect-ratio: 16 / 10; }
+.featured .shot:not(.main) { height: 120px; }
+.others .shot:not(.main) { height: 110px; }
+.shots:not(:has(.shot:nth-child(3))) .shot:not(.main) { height: 150px; }
+
+/* Popup */
+.lightbox { flex-direction: column; gap: 14px; padding: 56px 72px 28px; background: rgba(9, 18, 34, .94); backdrop-filter: blur(4px); }
+.lightbox img { max-width: 100%; max-height: calc(100vh - 150px); background: #fff; padding: 6px; border-radius: 6px; box-shadow: 0 24px 60px rgba(0, 0, 0, .5); cursor: default; }
+.lb-caption { color: #dbe5f1; font-size: .95rem; text-align: center; max-width: 70ch; margin: 0; }
+.lb-caption span { color: #8ea6c6; margin-left: 10px; font-variant-numeric: tabular-nums; }
+.lb-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .25); background: rgba(255, 255, 255, .08); color: #fff; font-size: 1.6rem; line-height: 1; cursor: pointer; display: grid; place-items: center; transition: background .2s, border-color .2s; }
+.lb-nav:hover { background: rgba(255, 255, 255, .2); border-color: rgba(255, 255, 255, .5); }
+.lb-prev { left: 16px; }
+.lb-next { right: 16px; }
+.lb-nav[hidden] { display: none; }
+.lightbox-close { width: 44px; height: 44px; border-radius: 50%; top: 14px; right: 16px; font-size: 1.9rem; transition: background .2s; }
+.lightbox-close:hover { background: rgba(255, 255, 255, .12); }
+@media (max-width: 760px) {
+  .lightbox { padding: 56px 12px 20px; }
+  .lb-nav { top: auto; bottom: 18px; transform: none; width: 42px; height: 42px; }
+  .lightbox img { max-height: calc(100vh - 190px); }
+  .lb-caption { padding: 0 52px; }
+}
