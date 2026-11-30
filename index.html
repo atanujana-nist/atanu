@@ -1,45 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Atanu Jana — Semiconductor, Embedded &amp; AI Systems Engineer</title>
-<meta name="description" content="Engineering portfolio of Atanu Jana — IoT, semiconductor devices, embedded AI and machine learning research, projects, patents and publications." />
-<meta name="keywords" content="Atanu Jana, IoT, AI-ML, semiconductor, embedded systems, engineering portfolio, smart irrigation, microplastic detection, machine learning, NIST University" />
-<meta name="author" content="Atanu Jana" />
-<meta name="theme-color" content="#0a0b0d" />
-<link rel="canonical" href="./index.html" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atanu Jana | Electronics &amp; Communication Engineering</title>
+<meta name="description" content="Atanu Jana — B.Tech ECE student at NIST University working on semiconductor devices, embedded systems and machine learning for hardware. Research, publications, patents and projects.">
+<meta name="author" content="Atanu Jana">
+<link rel="canonical" href="https://atanujana.vercel.app/">
 
-<!-- Open Graph -->
-<meta property="og:type" content="website" />
-<meta property="og:title" content="Atanu Jana — Semiconductor, Embedded & AI Systems Engineer" />
-<meta property="og:description" content="Engineering portfolio featuring IoT, semiconductor device research, embedded AI and machine learning — projects, patents and publications." />
-<meta property="og:image" content="assets/img/atanu.jpg" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Atanu Jana — Engineering Portfolio" />
-<meta name="twitter:description" content="IoT, semiconductor devices, embedded AI &amp; machine learning — projects, research and patents." />
-<meta name="twitter:image" content="assets/img/atanu.jpg" />
+<meta property="og:type" content="website">
+<meta property="og:title" content="Atanu Jana | Electronics &amp; Communication Engineering">
+<meta property="og:description" content="Semiconductor devices, embedded systems and machine learning for hardware — research, publications, patents and projects.">
+<meta property="og:image" content="assets/img/atanu.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#12284a">
 
-<!-- Favicon (inline circuit-dot mark) -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a0b0d'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23d98a4f'/%3E%3Cpath d='M16 2v7M16 23v7M2 16h7M23 16h7' stroke='%23d98a4f' stroke-width='2'/%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2312284a'/%3E%3Ctext x='16' y='22' font-family='Georgia,serif' font-size='16' fill='white' text-anchor='middle'%3EAJ%3C/text%3E%3C/svg%3E">
 
-<!-- Preconnect -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
 
-<link rel="stylesheet" href="css/style.css" />
-
-<!-- JSON-LD structured data -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Atanu Jana",
-  "jobTitle": "Electronics & Communication Engineering Researcher",
-  "affiliation": "NIST University, India",
+  "jobTitle": "Undergraduate Researcher, Electronics & Communication Engineering",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "NIST University, Berhampur" },
   "email": "mailto:atanu.jana.research@gmail.com",
+  "url": "https://atanujana.vercel.app/",
   "sameAs": [
     "https://www.linkedin.com/in/atanu1108",
     "https://orcid.org/0009-0007-7192-2343"
@@ -48,687 +39,974 @@
 </script>
 </head>
 <body>
-<a href="#main" class="skip-link">Skip to content</a>
-<div class="bg-grid" aria-hidden="true"></div>
-<svg class="bg-grain" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-  <filter id="grainFilter"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
-  <rect width="100%" height="100%" filter="url(#grainFilter)"/>
-</svg>
-<div class="bg-glow" aria-hidden="true"></div>
-<div class="scroll-progress" id="scroll-progress"></div>
+<a class="skip" href="#main">Skip to content</a>
 
-<nav class="site-nav" id="site-nav">
-  <div class="container nav-inner">
-    <a href="#home" class="nav-logo"><span class="dot"></span>AJ · ENGINEERING</a>
-    <div class="nav-links" id="nav-links">
-      <a href="#home">Home</a>
+<header class="top">
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="wrap top-inner">
+    <a href="#about" class="brand">Atanu Jana</a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" class="nav">
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
       <a href="#projects">Projects</a>
-      <a href="#research">Research</a>
-      <a href="#marketplace">Marketplace</a>
+      <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
-    </div>
-    <div class="nav-actions">
-      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark theme">
-        <i class="fa-solid fa-moon i-moon" aria-hidden="true"></i>
-        <i class="fa-solid fa-sun i-sun" aria-hidden="true"></i>
-      </button>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false">
-        <i class="fa-solid fa-bars"></i>
-      </button>
-    </div>
+      <a class="nav-cv" href="assets/cv/CV_Atanu_Jana.pdf" target="_blank" rel="noopener">CV</a>
+    </nav>
   </div>
-</nav>
+</header>
 
 <main id="main">
 
-  <!-- ==================== HERO ==================== -->
-  <section id="home" class="hero">
-    <svg class="hero-schematic" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <path class="sch-trace" d="M-20 560 L180 560 L210 520 L240 590 L270 560 L520 560 L550 500 L550 300 L620 300"/>
-      <path class="sch-trace sch-trace-2" d="M1220 140 L980 140 L950 180 L920 100 L890 140 L700 140 L670 200 L670 340"/>
-      <circle class="sch-node" cx="620" cy="300" r="5"/>
-      <circle class="sch-node" cx="670" cy="340" r="5"/>
-      <rect class="sch-chip" x="560" y="260" width="80" height="80" rx="6"/>
-      <line class="sch-pin" x1="560" y1="275" x2="540" y2="275"/>
-      <line class="sch-pin" x1="560" y1="295" x2="540" y2="295"/>
-      <line class="sch-pin" x1="560" y1="315" x2="540" y2="315"/>
-      <line class="sch-pin" x1="640" y1="275" x2="660" y2="275"/>
-      <line class="sch-pin" x1="640" y1="295" x2="660" y2="295"/>
-      <line class="sch-pin" x1="640" y1="315" x2="660" y2="315"/>
-    </svg>
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="eyebrow hero-kicker">ENGINEER &amp; RESEARCHER — NIST UNIVERSITY</div>
-        <h1>Atanu Jana<br><span class="last">builds hardware that thinks.</span></h1>
-        <div class="hero-role" aria-live="polite">
-          <span id="typewriter"></span><span class="caret" aria-hidden="true"></span>
-        </div>
-        <p class="lede">
-          I bridge hardware and artificial intelligence to solve real-world problems —
-          researching semiconductor devices, building embedded IoT systems, and
-          shipping applied machine-learning tools for agriculture, materials science and diagnostics.
-        </p>
-        <div class="hero-actions">
-          <a href="#marketplace" class="btn btn-primary"><i class="fa-solid fa-rocket"></i> Explore Solutions</a>
-          <a href="#projects" class="btn btn-ghost"><i class="fa-solid fa-microchip"></i> View Projects</a>
-        </div>
-        <div class="hero-contact">
-          <a href="mailto:atanu.jana.research@gmail.com"><i class="fa-solid fa-envelope"></i> atanu.jana.research@gmail.com</a>
-          <a href="https://www.linkedin.com/in/atanu1108" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
-          <a href="https://orcid.org/0009-0007-7192-2343" target="_blank" rel="noopener"><i class="fa-brands fa-orcid"></i> ORCID</a>
-        </div>
-      </div>
-
-      <div class="hero-portrait">
-        <div class="portrait-frame">
-          <svg class="trace-ring" viewBox="0 0 200 200" aria-hidden="true">
-            <circle class="ring-dial" cx="100" cy="100" r="98" fill="none" stroke="var(--text-faint)" stroke-width="2" stroke-dasharray="1 13.5" stroke-linecap="round" opacity=".55"/>
-            <circle class="ring-a" cx="100" cy="100" r="94" fill="none" stroke="var(--copper)" stroke-width="1" stroke-dasharray="4 10" opacity=".8"/>
-            <circle class="ring-b" cx="100" cy="100" r="84" fill="none" stroke="var(--signal)" stroke-width="1" stroke-dasharray="1 6" opacity=".55"/>
-            <line x1="100" y1="6" x2="100" y2="-14" stroke="var(--line)" stroke-width="1"/>
-            <line x1="18.6" y1="147" x2="2" y2="168" stroke="var(--line)" stroke-width="1"/>
-            <line x1="181.4" y1="147" x2="198" y2="168" stroke="var(--line)" stroke-width="1"/>
-          </svg>
-          <div class="orbit-node node-1" style="left:50%; top:-23%;"><span class="dot"></span>IoT Systems</div>
-          <div class="orbit-node node-2" style="left:-12.7%; top:93.5%;"><span class="dot"></span>Semiconductors</div>
-          <div class="orbit-node node-3" style="left:112.7%; top:93.5%;"><span class="dot"></span>AI / ML</div>
-          <span class="corner tl" aria-hidden="true"></span>
-          <span class="corner br" aria-hidden="true"></span>
-          <img src="assets/img/atanu.jpg" alt="Portrait of Atanu Jana" width="360" height="360" fetchpriority="high" />
-        </div>
-      </div>
+<!-- ABOUT -->
+<section id="about" class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="kicker">B.Tech, Electronics and Communication Engineering, NIST University, Berhampur</p>
+      <h1>Atanu Jana</h1>
+      <p class="lead">
+        I'm an undergraduate researcher working on semiconductor devices, embedded systems,
+        and machine learning inside hardware. Most of what I build starts as a lab problem:
+        classifying wafer defects, reading crystallinity from XRD scans, or getting a low-cost
+        sensor node to make useful decisions in a field or a water sample.
+      </p>
+      <p>
+        I'm a research assistant in the Device Fabrication and Characterization Lab at
+        NIST University, and a remote research intern at the Insight Centre for Data Analytics,
+        University of Galway, building a multi-agent AI framework for air-quality monitoring.
+      </p>
+      <p class="hero-links">
+        <a class="btn" href="assets/cv/CV_Atanu_Jana.pdf" target="_blank" rel="noopener">Download CV</a>
+        <a href="mailto:atanu.jana.research@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/atanu1108" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://orcid.org/0009-0007-7192-2343" target="_blank" rel="noopener">ORCID</a>
+      </p>
     </div>
-  </section>
+    <figure class="hero-figure">
+      <svg class="wafer" viewBox="0 0 560 560" aria-hidden="true" focusable="false">
+<defs><radialGradient id="wg" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#2b4f80"/><stop offset=".55" stop-color="#1a355e"/><stop offset="1" stop-color="#132a4c"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9fc3ff" stop-opacity=".22"/><stop offset=".45" stop-color="#b9a6ff" stop-opacity=".06"/><stop offset="1" stop-color="#7fe0d6" stop-opacity=".12"/></linearGradient><linearGradient id="scanG" x1="0" x2="1"><stop offset="0" stop-color="#9fd0ff" stop-opacity="0"/><stop offset=".85" stop-color="#9fd0ff" stop-opacity=".22"/><stop offset="1" stop-color="#e6f3ff" stop-opacity=".9"/></linearGradient><clipPath id="wclip"><circle cx="280" cy="280" r="260"/></clipPath></defs>
+<circle cx="280" cy="280" r="260" fill="url(#wg)" stroke="#5f86b8" stroke-opacity=".55" stroke-width="1.2"/>
+<path d="M271 539 a9 9 0 0 0 18 0" fill="#12284a"/>
+<rect class="d" x="41.5" y="221.5" width="17" height="17" rx="1" style="--t:1.05s"/>
+<rect class="d" x="41.5" y="241.5" width="17" height="17" rx="1" style="--t:1.03s"/>
+<rect class="d" x="41.5" y="261.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d x" x="41.5" y="281.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d" x="41.5" y="301.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d" x="41.5" y="321.5" width="17" height="17" rx="1" style="--t:1.03s"/>
+<rect class="d x" x="61.5" y="161.5" width="17" height="17" rx="1" style="--t:1.06s"/>
+<rect class="d" x="61.5" y="181.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d x" x="61.5" y="201.5" width="17" height="17" rx="1" style="--t:0.99s"/>
+<rect class="d" x="61.5" y="221.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="61.5" y="241.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="61.5" y="261.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="61.5" y="281.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="61.5" y="301.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="61.5" y="321.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="61.5" y="341.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="61.5" y="361.5" width="17" height="17" rx="1" style="--t:0.99s"/>
+<rect class="d" x="61.5" y="381.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d" x="81.5" y="141.5" width="17" height="17" rx="1" style="--t:1.03s"/>
+<rect class="d" x="81.5" y="161.5" width="17" height="17" rx="1" style="--t:0.99s"/>
+<rect class="d" x="81.5" y="181.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="81.5" y="201.5" width="17" height="17" rx="1" style="--t:0.91s"/>
+<rect class="d" x="81.5" y="221.5" width="17" height="17" rx="1" style="--t:0.88s"/>
+<rect class="d" x="81.5" y="241.5" width="17" height="17" rx="1" style="--t:0.86s"/>
+<rect class="d" x="81.5" y="261.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="81.5" y="281.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="81.5" y="301.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="81.5" y="321.5" width="17" height="17" rx="1" style="--t:0.86s"/>
+<rect class="d" x="81.5" y="341.5" width="17" height="17" rx="1" style="--t:0.88s"/>
+<rect class="d" x="81.5" y="361.5" width="17" height="17" rx="1" style="--t:0.91s"/>
+<rect class="d" x="81.5" y="381.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="81.5" y="401.5" width="17" height="17" rx="1" style="--t:0.99s"/>
+<rect class="d" x="101.5" y="121.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d" x="101.5" y="141.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="101.5" y="161.5" width="17" height="17" rx="1" style="--t:0.92s"/>
+<rect class="d" x="101.5" y="181.5" width="17" height="17" rx="1" style="--t:0.87s"/>
+<rect class="d" x="101.5" y="201.5" width="17" height="17" rx="1" style="--t:0.83s"/>
+<rect class="d" x="101.5" y="221.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="101.5" y="241.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="101.5" y="261.5" width="17" height="17" rx="1" style="--t:0.77s"/>
+<rect class="d" x="101.5" y="281.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="101.5" y="301.5" width="17" height="17" rx="1" style="--t:0.77s"/>
+<rect class="d" x="101.5" y="321.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="101.5" y="341.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="101.5" y="361.5" width="17" height="17" rx="1" style="--t:0.83s"/>
+<rect class="d" x="101.5" y="381.5" width="17" height="17" rx="1" style="--t:0.87s"/>
+<rect class="d" x="101.5" y="401.5" width="17" height="17" rx="1" style="--t:0.92s"/>
+<rect class="d" x="101.5" y="421.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="121.5" y="101.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d" x="121.5" y="121.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="121.5" y="141.5" width="17" height="17" rx="1" style="--t:0.9s"/>
+<rect class="d" x="121.5" y="161.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="121.5" y="181.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="121.5" y="201.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="121.5" y="221.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="121.5" y="241.5" width="17" height="17" rx="1" style="--t:0.7s"/>
+<rect class="d" x="121.5" y="261.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="121.5" y="281.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="121.5" y="301.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="121.5" y="321.5" width="17" height="17" rx="1" style="--t:0.7s"/>
+<rect class="d" x="121.5" y="341.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="121.5" y="361.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="121.5" y="381.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="121.5" y="401.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="121.5" y="421.5" width="17" height="17" rx="1" style="--t:0.9s"/>
+<rect class="d" x="121.5" y="441.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="141.5" y="81.5" width="17" height="17" rx="1" style="--t:1.03s"/>
+<rect class="d" x="141.5" y="101.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="141.5" y="121.5" width="17" height="17" rx="1" style="--t:0.9s"/>
+<rect class="d" x="141.5" y="141.5" width="17" height="17" rx="1" style="--t:0.84s"/>
+<rect class="d" x="141.5" y="161.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="141.5" y="181.5" width="17" height="17" rx="1" style="--t:0.73s"/>
+<rect class="d" x="141.5" y="201.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="141.5" y="221.5" width="17" height="17" rx="1" style="--t:0.64s"/>
+<rect class="d" x="141.5" y="241.5" width="17" height="17" rx="1" style="--t:0.62s"/>
+<rect class="d" x="141.5" y="261.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="141.5" y="281.5" width="17" height="17" rx="1" style="--t:0.59s"/>
+<rect class="d" x="141.5" y="301.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d x" x="141.5" y="321.5" width="17" height="17" rx="1" style="--t:0.62s"/>
+<rect class="d" x="141.5" y="341.5" width="17" height="17" rx="1" style="--t:0.64s"/>
+<rect class="d" x="141.5" y="361.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="141.5" y="381.5" width="17" height="17" rx="1" style="--t:0.73s"/>
+<rect class="d" x="141.5" y="401.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="141.5" y="421.5" width="17" height="17" rx="1" style="--t:0.84s"/>
+<rect class="d" x="141.5" y="441.5" width="17" height="17" rx="1" style="--t:0.9s"/>
+<rect class="d" x="141.5" y="461.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="161.5" y="61.5" width="17" height="17" rx="1" style="--t:1.06s"/>
+<rect class="d" x="161.5" y="81.5" width="17" height="17" rx="1" style="--t:0.99s"/>
+<rect class="d" x="161.5" y="101.5" width="17" height="17" rx="1" style="--t:0.92s"/>
+<rect class="d" x="161.5" y="121.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="161.5" y="141.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="161.5" y="161.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="161.5" y="181.5" width="17" height="17" rx="1" style="--t:0.66s"/>
+<rect class="d" x="161.5" y="201.5" width="17" height="17" rx="1" style="--t:0.61s"/>
+<rect class="d" x="161.5" y="221.5" width="17" height="17" rx="1" style="--t:0.57s"/>
+<rect class="d" x="161.5" y="241.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="161.5" y="261.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="161.5" y="281.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="161.5" y="301.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="161.5" y="321.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="161.5" y="341.5" width="17" height="17" rx="1" style="--t:0.57s"/>
+<rect class="d" x="161.5" y="361.5" width="17" height="17" rx="1" style="--t:0.61s"/>
+<rect class="d" x="161.5" y="381.5" width="17" height="17" rx="1" style="--t:0.66s"/>
+<rect class="d" x="161.5" y="401.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="161.5" y="421.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="161.5" y="441.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d x" x="161.5" y="461.5" width="17" height="17" rx="1" style="--t:0.92s"/>
+<rect class="d" x="161.5" y="481.5" width="17" height="17" rx="1" style="--t:0.99s"/>
+<rect class="d" x="181.5" y="61.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d" x="181.5" y="81.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="181.5" y="101.5" width="17" height="17" rx="1" style="--t:0.87s"/>
+<rect class="d" x="181.5" y="121.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="181.5" y="141.5" width="17" height="17" rx="1" style="--t:0.73s"/>
+<rect class="d" x="181.5" y="161.5" width="17" height="17" rx="1" style="--t:0.66s"/>
+<rect class="d" x="181.5" y="181.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="181.5" y="201.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="181.5" y="221.5" width="17" height="17" rx="1" style="--t:0.49s"/>
+<rect class="d" x="181.5" y="241.5" width="17" height="17" rx="1" style="--t:0.46s"/>
+<rect class="d" x="181.5" y="261.5" width="17" height="17" rx="1" style="--t:0.43s"/>
+<rect class="d" x="181.5" y="281.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="181.5" y="301.5" width="17" height="17" rx="1" style="--t:0.43s"/>
+<rect class="d" x="181.5" y="321.5" width="17" height="17" rx="1" style="--t:0.46s"/>
+<rect class="d" x="181.5" y="341.5" width="17" height="17" rx="1" style="--t:0.49s"/>
+<rect class="d" x="181.5" y="361.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="181.5" y="381.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="181.5" y="401.5" width="17" height="17" rx="1" style="--t:0.66s"/>
+<rect class="d" x="181.5" y="421.5" width="17" height="17" rx="1" style="--t:0.73s"/>
+<rect class="d" x="181.5" y="441.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="181.5" y="461.5" width="17" height="17" rx="1" style="--t:0.87s"/>
+<rect class="d x" x="181.5" y="481.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d x" x="201.5" y="61.5" width="17" height="17" rx="1" style="--t:0.99s"/>
+<rect class="d" x="201.5" y="81.5" width="17" height="17" rx="1" style="--t:0.91s"/>
+<rect class="d" x="201.5" y="101.5" width="17" height="17" rx="1" style="--t:0.83s"/>
+<rect class="d" x="201.5" y="121.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="201.5" y="141.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="201.5" y="161.5" width="17" height="17" rx="1" style="--t:0.61s"/>
+<rect class="d" x="201.5" y="181.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="201.5" y="201.5" width="17" height="17" rx="1" style="--t:0.48s"/>
+<rect class="d" x="201.5" y="221.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="201.5" y="241.5" width="17" height="17" rx="1" style="--t:0.38s"/>
+<rect class="d" x="201.5" y="261.5" width="17" height="17" rx="1" style="--t:0.35s"/>
+<rect class="d" x="201.5" y="281.5" width="17" height="17" rx="1" style="--t:0.34s"/>
+<rect class="d" x="201.5" y="301.5" width="17" height="17" rx="1" style="--t:0.35s"/>
+<rect class="d" x="201.5" y="321.5" width="17" height="17" rx="1" style="--t:0.38s"/>
+<rect class="d" x="201.5" y="341.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="201.5" y="361.5" width="17" height="17" rx="1" style="--t:0.48s"/>
+<rect class="d" x="201.5" y="381.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="201.5" y="401.5" width="17" height="17" rx="1" style="--t:0.61s"/>
+<rect class="d" x="201.5" y="421.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="201.5" y="441.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="201.5" y="461.5" width="17" height="17" rx="1" style="--t:0.83s"/>
+<rect class="d" x="201.5" y="481.5" width="17" height="17" rx="1" style="--t:0.91s"/>
+<rect class="d x" x="221.5" y="41.5" width="17" height="17" rx="1" style="--t:1.05s"/>
+<rect class="d" x="221.5" y="61.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="221.5" y="81.5" width="17" height="17" rx="1" style="--t:0.88s"/>
+<rect class="d" x="221.5" y="101.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="221.5" y="121.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="221.5" y="141.5" width="17" height="17" rx="1" style="--t:0.64s"/>
+<rect class="d" x="221.5" y="161.5" width="17" height="17" rx="1" style="--t:0.57s"/>
+<rect class="d" x="221.5" y="181.5" width="17" height="17" rx="1" style="--t:0.49s"/>
+<rect class="d" x="221.5" y="201.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="221.5" y="221.5" width="17" height="17" rx="1" style="--t:0.36s"/>
+<rect class="d" x="221.5" y="241.5" width="17" height="17" rx="1" style="--t:0.31s"/>
+<rect class="d" x="221.5" y="261.5" width="17" height="17" rx="1" style="--t:0.27s"/>
+<rect class="d" x="221.5" y="281.5" width="17" height="17" rx="1" style="--t:0.25s"/>
+<rect class="d" x="221.5" y="301.5" width="17" height="17" rx="1" style="--t:0.27s"/>
+<rect class="d" x="221.5" y="321.5" width="17" height="17" rx="1" style="--t:0.31s"/>
+<rect class="d" x="221.5" y="341.5" width="17" height="17" rx="1" style="--t:0.36s"/>
+<rect class="d" x="221.5" y="361.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="221.5" y="381.5" width="17" height="17" rx="1" style="--t:0.49s"/>
+<rect class="d" x="221.5" y="401.5" width="17" height="17" rx="1" style="--t:0.57s"/>
+<rect class="d" x="221.5" y="421.5" width="17" height="17" rx="1" style="--t:0.64s"/>
+<rect class="d" x="221.5" y="441.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="221.5" y="461.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="221.5" y="481.5" width="17" height="17" rx="1" style="--t:0.88s"/>
+<rect class="d" x="221.5" y="501.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="241.5" y="41.5" width="17" height="17" rx="1" style="--t:1.03s"/>
+<rect class="d" x="241.5" y="61.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="241.5" y="81.5" width="17" height="17" rx="1" style="--t:0.86s"/>
+<rect class="d" x="241.5" y="101.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="241.5" y="121.5" width="17" height="17" rx="1" style="--t:0.7s"/>
+<rect class="d" x="241.5" y="141.5" width="17" height="17" rx="1" style="--t:0.62s"/>
+<rect class="d" x="241.5" y="161.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="241.5" y="181.5" width="17" height="17" rx="1" style="--t:0.46s"/>
+<rect class="d" x="241.5" y="201.5" width="17" height="17" rx="1" style="--t:0.38s"/>
+<rect class="d" x="241.5" y="221.5" width="17" height="17" rx="1" style="--t:0.31s"/>
+<rect class="d" x="241.5" y="241.5" width="17" height="17" rx="1" style="--t:0.24s"/>
+<rect class="d" x="241.5" y="261.5" width="17" height="17" rx="1" style="--t:0.19s"/>
+<rect class="d" x="241.5" y="281.5" width="17" height="17" rx="1" style="--t:0.17s"/>
+<rect class="d" x="241.5" y="301.5" width="17" height="17" rx="1" style="--t:0.19s"/>
+<rect class="d" x="241.5" y="321.5" width="17" height="17" rx="1" style="--t:0.24s"/>
+<rect class="d" x="241.5" y="341.5" width="17" height="17" rx="1" style="--t:0.31s"/>
+<rect class="d" x="241.5" y="361.5" width="17" height="17" rx="1" style="--t:0.38s"/>
+<rect class="d" x="241.5" y="381.5" width="17" height="17" rx="1" style="--t:0.46s"/>
+<rect class="d" x="241.5" y="401.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="241.5" y="421.5" width="17" height="17" rx="1" style="--t:0.62s"/>
+<rect class="d" x="241.5" y="441.5" width="17" height="17" rx="1" style="--t:0.7s"/>
+<rect class="d" x="241.5" y="461.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="241.5" y="481.5" width="17" height="17" rx="1" style="--t:0.86s"/>
+<rect class="d" x="241.5" y="501.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d x" x="261.5" y="41.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d" x="261.5" y="61.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="261.5" y="81.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="261.5" y="101.5" width="17" height="17" rx="1" style="--t:0.77s"/>
+<rect class="d" x="261.5" y="121.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="261.5" y="141.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="261.5" y="161.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="261.5" y="181.5" width="17" height="17" rx="1" style="--t:0.43s"/>
+<rect class="d" x="261.5" y="201.5" width="17" height="17" rx="1" style="--t:0.35s"/>
+<rect class="d" x="261.5" y="221.5" width="17" height="17" rx="1" style="--t:0.27s"/>
+<rect class="d" x="261.5" y="241.5" width="17" height="17" rx="1" style="--t:0.19s"/>
+<rect class="d" x="261.5" y="261.5" width="17" height="17" rx="1" style="--t:0.12s"/>
+<rect class="d" x="261.5" y="281.5" width="17" height="17" rx="1" style="--t:0.08s"/>
+<rect class="d" x="261.5" y="301.5" width="17" height="17" rx="1" style="--t:0.12s"/>
+<rect class="d" x="261.5" y="321.5" width="17" height="17" rx="1" style="--t:0.19s"/>
+<rect class="d" x="261.5" y="341.5" width="17" height="17" rx="1" style="--t:0.27s"/>
+<rect class="d" x="261.5" y="361.5" width="17" height="17" rx="1" style="--t:0.35s"/>
+<rect class="d" x="261.5" y="381.5" width="17" height="17" rx="1" style="--t:0.43s"/>
+<rect class="d" x="261.5" y="401.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="261.5" y="421.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="261.5" y="441.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="261.5" y="461.5" width="17" height="17" rx="1" style="--t:0.77s"/>
+<rect class="d" x="261.5" y="481.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="261.5" y="501.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="281.5" y="41.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d" x="281.5" y="61.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="281.5" y="81.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d x" x="281.5" y="101.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="281.5" y="121.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="281.5" y="141.5" width="17" height="17" rx="1" style="--t:0.59s"/>
+<rect class="d" x="281.5" y="161.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="281.5" y="181.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="281.5" y="201.5" width="17" height="17" rx="1" style="--t:0.34s"/>
+<rect class="d" x="281.5" y="221.5" width="17" height="17" rx="1" style="--t:0.25s"/>
+<rect class="d" x="281.5" y="241.5" width="17" height="17" rx="1" style="--t:0.17s"/>
+<rect class="d" x="281.5" y="261.5" width="17" height="17" rx="1" style="--t:0.08s"/>
+<rect class="d" x="281.5" y="281.5" width="17" height="17" rx="1" style="--t:0.0s"/>
+<rect class="d" x="281.5" y="301.5" width="17" height="17" rx="1" style="--t:0.08s"/>
+<rect class="d" x="281.5" y="321.5" width="17" height="17" rx="1" style="--t:0.17s"/>
+<rect class="d" x="281.5" y="341.5" width="17" height="17" rx="1" style="--t:0.25s"/>
+<rect class="d" x="281.5" y="361.5" width="17" height="17" rx="1" style="--t:0.34s"/>
+<rect class="d" x="281.5" y="381.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="281.5" y="401.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="281.5" y="421.5" width="17" height="17" rx="1" style="--t:0.59s"/>
+<rect class="d" x="281.5" y="441.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="281.5" y="461.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="281.5" y="481.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="281.5" y="501.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="301.5" y="41.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d" x="301.5" y="61.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="301.5" y="81.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="301.5" y="101.5" width="17" height="17" rx="1" style="--t:0.77s"/>
+<rect class="d" x="301.5" y="121.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d x" x="301.5" y="141.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="301.5" y="161.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="301.5" y="181.5" width="17" height="17" rx="1" style="--t:0.43s"/>
+<rect class="d x" x="301.5" y="201.5" width="17" height="17" rx="1" style="--t:0.35s"/>
+<rect class="d" x="301.5" y="221.5" width="17" height="17" rx="1" style="--t:0.27s"/>
+<rect class="d" x="301.5" y="241.5" width="17" height="17" rx="1" style="--t:0.19s"/>
+<rect class="d" x="301.5" y="261.5" width="17" height="17" rx="1" style="--t:0.12s"/>
+<rect class="d" x="301.5" y="281.5" width="17" height="17" rx="1" style="--t:0.08s"/>
+<rect class="d" x="301.5" y="301.5" width="17" height="17" rx="1" style="--t:0.12s"/>
+<rect class="d" x="301.5" y="321.5" width="17" height="17" rx="1" style="--t:0.19s"/>
+<rect class="d" x="301.5" y="341.5" width="17" height="17" rx="1" style="--t:0.27s"/>
+<rect class="d" x="301.5" y="361.5" width="17" height="17" rx="1" style="--t:0.35s"/>
+<rect class="d" x="301.5" y="381.5" width="17" height="17" rx="1" style="--t:0.43s"/>
+<rect class="d" x="301.5" y="401.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="301.5" y="421.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="301.5" y="441.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="301.5" y="461.5" width="17" height="17" rx="1" style="--t:0.77s"/>
+<rect class="d" x="301.5" y="481.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="301.5" y="501.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="321.5" y="41.5" width="17" height="17" rx="1" style="--t:1.03s"/>
+<rect class="d" x="321.5" y="61.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="321.5" y="81.5" width="17" height="17" rx="1" style="--t:0.86s"/>
+<rect class="d" x="321.5" y="101.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="321.5" y="121.5" width="17" height="17" rx="1" style="--t:0.7s"/>
+<rect class="d" x="321.5" y="141.5" width="17" height="17" rx="1" style="--t:0.62s"/>
+<rect class="d" x="321.5" y="161.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="321.5" y="181.5" width="17" height="17" rx="1" style="--t:0.46s"/>
+<rect class="d x" x="321.5" y="201.5" width="17" height="17" rx="1" style="--t:0.38s"/>
+<rect class="d x" x="321.5" y="221.5" width="17" height="17" rx="1" style="--t:0.31s"/>
+<rect class="d x" x="321.5" y="241.5" width="17" height="17" rx="1" style="--t:0.24s"/>
+<rect class="d" x="321.5" y="261.5" width="17" height="17" rx="1" style="--t:0.19s"/>
+<rect class="d" x="321.5" y="281.5" width="17" height="17" rx="1" style="--t:0.17s"/>
+<rect class="d" x="321.5" y="301.5" width="17" height="17" rx="1" style="--t:0.19s"/>
+<rect class="d" x="321.5" y="321.5" width="17" height="17" rx="1" style="--t:0.24s"/>
+<rect class="d" x="321.5" y="341.5" width="17" height="17" rx="1" style="--t:0.31s"/>
+<rect class="d" x="321.5" y="361.5" width="17" height="17" rx="1" style="--t:0.38s"/>
+<rect class="d" x="321.5" y="381.5" width="17" height="17" rx="1" style="--t:0.46s"/>
+<rect class="d" x="321.5" y="401.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="321.5" y="421.5" width="17" height="17" rx="1" style="--t:0.62s"/>
+<rect class="d" x="321.5" y="441.5" width="17" height="17" rx="1" style="--t:0.7s"/>
+<rect class="d" x="321.5" y="461.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="321.5" y="481.5" width="17" height="17" rx="1" style="--t:0.86s"/>
+<rect class="d" x="321.5" y="501.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d x" x="341.5" y="61.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="341.5" y="81.5" width="17" height="17" rx="1" style="--t:0.88s"/>
+<rect class="d" x="341.5" y="101.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="341.5" y="121.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="341.5" y="141.5" width="17" height="17" rx="1" style="--t:0.64s"/>
+<rect class="d" x="341.5" y="161.5" width="17" height="17" rx="1" style="--t:0.57s"/>
+<rect class="d" x="341.5" y="181.5" width="17" height="17" rx="1" style="--t:0.49s"/>
+<rect class="d x" x="341.5" y="201.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="341.5" y="221.5" width="17" height="17" rx="1" style="--t:0.36s"/>
+<rect class="d" x="341.5" y="241.5" width="17" height="17" rx="1" style="--t:0.31s"/>
+<rect class="d" x="341.5" y="261.5" width="17" height="17" rx="1" style="--t:0.27s"/>
+<rect class="d" x="341.5" y="281.5" width="17" height="17" rx="1" style="--t:0.25s"/>
+<rect class="d" x="341.5" y="301.5" width="17" height="17" rx="1" style="--t:0.27s"/>
+<rect class="d" x="341.5" y="321.5" width="17" height="17" rx="1" style="--t:0.31s"/>
+<rect class="d" x="341.5" y="341.5" width="17" height="17" rx="1" style="--t:0.36s"/>
+<rect class="d" x="341.5" y="361.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="341.5" y="381.5" width="17" height="17" rx="1" style="--t:0.49s"/>
+<rect class="d" x="341.5" y="401.5" width="17" height="17" rx="1" style="--t:0.57s"/>
+<rect class="d" x="341.5" y="421.5" width="17" height="17" rx="1" style="--t:0.64s"/>
+<rect class="d" x="341.5" y="441.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="341.5" y="461.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="341.5" y="481.5" width="17" height="17" rx="1" style="--t:0.88s"/>
+<rect class="d" x="361.5" y="61.5" width="17" height="17" rx="1" style="--t:0.99s"/>
+<rect class="d x" x="361.5" y="81.5" width="17" height="17" rx="1" style="--t:0.91s"/>
+<rect class="d" x="361.5" y="101.5" width="17" height="17" rx="1" style="--t:0.83s"/>
+<rect class="d" x="361.5" y="121.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d x" x="361.5" y="141.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="361.5" y="161.5" width="17" height="17" rx="1" style="--t:0.61s"/>
+<rect class="d" x="361.5" y="181.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d x" x="361.5" y="201.5" width="17" height="17" rx="1" style="--t:0.48s"/>
+<rect class="d x" x="361.5" y="221.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="361.5" y="241.5" width="17" height="17" rx="1" style="--t:0.38s"/>
+<rect class="d" x="361.5" y="261.5" width="17" height="17" rx="1" style="--t:0.35s"/>
+<rect class="d" x="361.5" y="281.5" width="17" height="17" rx="1" style="--t:0.34s"/>
+<rect class="d" x="361.5" y="301.5" width="17" height="17" rx="1" style="--t:0.35s"/>
+<rect class="d" x="361.5" y="321.5" width="17" height="17" rx="1" style="--t:0.38s"/>
+<rect class="d" x="361.5" y="341.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="361.5" y="361.5" width="17" height="17" rx="1" style="--t:0.48s"/>
+<rect class="d" x="361.5" y="381.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="361.5" y="401.5" width="17" height="17" rx="1" style="--t:0.61s"/>
+<rect class="d" x="361.5" y="421.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="361.5" y="441.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="361.5" y="461.5" width="17" height="17" rx="1" style="--t:0.83s"/>
+<rect class="d" x="361.5" y="481.5" width="17" height="17" rx="1" style="--t:0.91s"/>
+<rect class="d" x="381.5" y="61.5" width="17" height="17" rx="1" style="--t:1.02s"/>
+<rect class="d" x="381.5" y="81.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="381.5" y="101.5" width="17" height="17" rx="1" style="--t:0.87s"/>
+<rect class="d" x="381.5" y="121.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="381.5" y="141.5" width="17" height="17" rx="1" style="--t:0.73s"/>
+<rect class="d" x="381.5" y="161.5" width="17" height="17" rx="1" style="--t:0.66s"/>
+<rect class="d" x="381.5" y="181.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="381.5" y="201.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="381.5" y="221.5" width="17" height="17" rx="1" style="--t:0.49s"/>
+<rect class="d" x="381.5" y="241.5" width="17" height="17" rx="1" style="--t:0.46s"/>
+<rect class="d" x="381.5" y="261.5" width="17" height="17" rx="1" style="--t:0.43s"/>
+<rect class="d" x="381.5" y="281.5" width="17" height="17" rx="1" style="--t:0.42s"/>
+<rect class="d" x="381.5" y="301.5" width="17" height="17" rx="1" style="--t:0.43s"/>
+<rect class="d" x="381.5" y="321.5" width="17" height="17" rx="1" style="--t:0.46s"/>
+<rect class="d" x="381.5" y="341.5" width="17" height="17" rx="1" style="--t:0.49s"/>
+<rect class="d" x="381.5" y="361.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="381.5" y="381.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="381.5" y="401.5" width="17" height="17" rx="1" style="--t:0.66s"/>
+<rect class="d" x="381.5" y="421.5" width="17" height="17" rx="1" style="--t:0.73s"/>
+<rect class="d" x="381.5" y="441.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="381.5" y="461.5" width="17" height="17" rx="1" style="--t:0.87s"/>
+<rect class="d" x="381.5" y="481.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="401.5" y="81.5" width="17" height="17" rx="1" style="--t:0.99s"/>
+<rect class="d" x="401.5" y="101.5" width="17" height="17" rx="1" style="--t:0.92s"/>
+<rect class="d" x="401.5" y="121.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="401.5" y="141.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="401.5" y="161.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="401.5" y="181.5" width="17" height="17" rx="1" style="--t:0.66s"/>
+<rect class="d" x="401.5" y="201.5" width="17" height="17" rx="1" style="--t:0.61s"/>
+<rect class="d" x="401.5" y="221.5" width="17" height="17" rx="1" style="--t:0.57s"/>
+<rect class="d" x="401.5" y="241.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d" x="401.5" y="261.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="401.5" y="281.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="401.5" y="301.5" width="17" height="17" rx="1" style="--t:0.51s"/>
+<rect class="d" x="401.5" y="321.5" width="17" height="17" rx="1" style="--t:0.54s"/>
+<rect class="d x" x="401.5" y="341.5" width="17" height="17" rx="1" style="--t:0.57s"/>
+<rect class="d" x="401.5" y="361.5" width="17" height="17" rx="1" style="--t:0.61s"/>
+<rect class="d x" x="401.5" y="381.5" width="17" height="17" rx="1" style="--t:0.66s"/>
+<rect class="d" x="401.5" y="401.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="401.5" y="421.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="401.5" y="441.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="401.5" y="461.5" width="17" height="17" rx="1" style="--t:0.92s"/>
+<rect class="d" x="421.5" y="101.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="421.5" y="121.5" width="17" height="17" rx="1" style="--t:0.9s"/>
+<rect class="d" x="421.5" y="141.5" width="17" height="17" rx="1" style="--t:0.84s"/>
+<rect class="d" x="421.5" y="161.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="421.5" y="181.5" width="17" height="17" rx="1" style="--t:0.73s"/>
+<rect class="d" x="421.5" y="201.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="421.5" y="221.5" width="17" height="17" rx="1" style="--t:0.64s"/>
+<rect class="d" x="421.5" y="241.5" width="17" height="17" rx="1" style="--t:0.62s"/>
+<rect class="d" x="421.5" y="261.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="421.5" y="281.5" width="17" height="17" rx="1" style="--t:0.59s"/>
+<rect class="d" x="421.5" y="301.5" width="17" height="17" rx="1" style="--t:0.6s"/>
+<rect class="d" x="421.5" y="321.5" width="17" height="17" rx="1" style="--t:0.62s"/>
+<rect class="d" x="421.5" y="341.5" width="17" height="17" rx="1" style="--t:0.64s"/>
+<rect class="d" x="421.5" y="361.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="421.5" y="381.5" width="17" height="17" rx="1" style="--t:0.73s"/>
+<rect class="d" x="421.5" y="401.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="421.5" y="421.5" width="17" height="17" rx="1" style="--t:0.84s"/>
+<rect class="d" x="421.5" y="441.5" width="17" height="17" rx="1" style="--t:0.9s"/>
+<rect class="d x" x="441.5" y="121.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="441.5" y="141.5" width="17" height="17" rx="1" style="--t:0.9s"/>
+<rect class="d" x="441.5" y="161.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="441.5" y="181.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="441.5" y="201.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="441.5" y="221.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="441.5" y="241.5" width="17" height="17" rx="1" style="--t:0.7s"/>
+<rect class="d" x="441.5" y="261.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="441.5" y="281.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="441.5" y="301.5" width="17" height="17" rx="1" style="--t:0.68s"/>
+<rect class="d" x="441.5" y="321.5" width="17" height="17" rx="1" style="--t:0.7s"/>
+<rect class="d" x="441.5" y="341.5" width="17" height="17" rx="1" style="--t:0.72s"/>
+<rect class="d" x="441.5" y="361.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="441.5" y="381.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="441.5" y="401.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="441.5" y="421.5" width="17" height="17" rx="1" style="--t:0.9s"/>
+<rect class="d" x="461.5" y="141.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="461.5" y="161.5" width="17" height="17" rx="1" style="--t:0.92s"/>
+<rect class="d" x="461.5" y="181.5" width="17" height="17" rx="1" style="--t:0.87s"/>
+<rect class="d" x="461.5" y="201.5" width="17" height="17" rx="1" style="--t:0.83s"/>
+<rect class="d" x="461.5" y="221.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="461.5" y="241.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d x" x="461.5" y="261.5" width="17" height="17" rx="1" style="--t:0.77s"/>
+<rect class="d" x="461.5" y="281.5" width="17" height="17" rx="1" style="--t:0.76s"/>
+<rect class="d" x="461.5" y="301.5" width="17" height="17" rx="1" style="--t:0.77s"/>
+<rect class="d" x="461.5" y="321.5" width="17" height="17" rx="1" style="--t:0.78s"/>
+<rect class="d" x="461.5" y="341.5" width="17" height="17" rx="1" style="--t:0.8s"/>
+<rect class="d" x="461.5" y="361.5" width="17" height="17" rx="1" style="--t:0.83s"/>
+<rect class="d x" x="461.5" y="381.5" width="17" height="17" rx="1" style="--t:0.87s"/>
+<rect class="d" x="461.5" y="401.5" width="17" height="17" rx="1" style="--t:0.92s"/>
+<rect class="d x" x="481.5" y="161.5" width="17" height="17" rx="1" style="--t:0.99s"/>
+<rect class="d" x="481.5" y="181.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d x" x="481.5" y="201.5" width="17" height="17" rx="1" style="--t:0.91s"/>
+<rect class="d x" x="481.5" y="221.5" width="17" height="17" rx="1" style="--t:0.88s"/>
+<rect class="d" x="481.5" y="241.5" width="17" height="17" rx="1" style="--t:0.86s"/>
+<rect class="d" x="481.5" y="261.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="481.5" y="281.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="481.5" y="301.5" width="17" height="17" rx="1" style="--t:0.85s"/>
+<rect class="d" x="481.5" y="321.5" width="17" height="17" rx="1" style="--t:0.86s"/>
+<rect class="d" x="481.5" y="341.5" width="17" height="17" rx="1" style="--t:0.88s"/>
+<rect class="d" x="481.5" y="361.5" width="17" height="17" rx="1" style="--t:0.91s"/>
+<rect class="d" x="481.5" y="381.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="501.5" y="221.5" width="17" height="17" rx="1" style="--t:0.96s"/>
+<rect class="d" x="501.5" y="241.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<rect class="d" x="501.5" y="261.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="501.5" y="281.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="501.5" y="301.5" width="17" height="17" rx="1" style="--t:0.93s"/>
+<rect class="d" x="501.5" y="321.5" width="17" height="17" rx="1" style="--t:0.95s"/>
+<circle cx="280" cy="280" r="260" fill="url(#sheen)" pointer-events="none"/>
+<g clip-path="url(#wclip)"><rect class="scan" x="-120" y="0" width="120" height="560" fill="url(#scanG)"/></g>
+</svg>
+      <img class="portrait" src="assets/img/atanu.jpg" alt="Atanu Jana" width="866" height="831">
+    </figure>
+  </div>
+</section>
 
-  <!-- ==================== SPEC STRIP / INSTRUMENT PANEL ==================== -->
-  <div class="spec-strip">
-    <div class="container spec-grid">
-      <div class="spec-item">
-        <svg class="gauge" viewBox="0 0 64 64" aria-hidden="true">
-          <circle class="gauge-track" cx="32" cy="32" r="27"/>
-          <circle class="gauge-arc" data-pct="0.9" cx="32" cy="32" r="27"/>
-          <circle class="gauge-tick" cx="32" cy="6" r="1.4"/>
-        </svg>
-        <div>
-          <div class="spec-value"><span data-count="9">0</span><span class="unit">no.</span></div>
-          <div class="spec-label">Engineering Projects</div>
-        </div>
-      </div>
-      <div class="spec-item">
-        <svg class="gauge" viewBox="0 0 64 64" aria-hidden="true">
-          <circle class="gauge-track" cx="32" cy="32" r="27"/>
-          <circle class="gauge-arc" data-pct="0.4" cx="32" cy="32" r="27"/>
-          <circle class="gauge-tick" cx="32" cy="6" r="1.4"/>
-        </svg>
-        <div>
-          <div class="spec-value"><span data-count="2">0</span><span class="unit">no.</span></div>
-          <div class="spec-label">Patents Filed (India)</div>
-        </div>
-      </div>
-      <div class="spec-item">
-        <svg class="gauge" viewBox="0 0 64 64" aria-hidden="true">
-          <circle class="gauge-track" cx="32" cy="32" r="27"/>
-          <circle class="gauge-arc" data-pct="0.65" cx="32" cy="32" r="27"/>
-          <circle class="gauge-tick" cx="32" cy="6" r="1.4"/>
-        </svg>
-        <div>
-          <div class="spec-value"><span data-count="4">0</span><span class="unit">no.</span></div>
-          <div class="spec-label">Publications</div>
-        </div>
-      </div>
-      <div class="spec-item">
-        <svg class="gauge" viewBox="0 0 64 64" aria-hidden="true">
-          <circle class="gauge-track" cx="32" cy="32" r="27"/>
-          <circle class="gauge-arc" data-pct="0.75" cx="32" cy="32" r="27"/>
-          <circle class="gauge-tick" cx="32" cy="6" r="1.4"/>
-        </svg>
-        <div>
-          <div class="spec-value"><span data-count="5">0</span><span class="unit">no.</span></div>
-          <div class="spec-label">Research Roles</div>
-        </div>
-      </div>
+<!-- INTERESTS -->
+<section class="block">
+  <div class="wrap side">
+    <h2>Research interests</h2>
+    <div>
+      <p>Semiconductor devices, intelligent embedded systems, and artificial intelligence &amp; machine learning, with a particular interest in where the three meet: data-driven fabrication and characterization, edge AI on low-cost hardware, and sensing systems for agriculture and the environment.</p>
+      <p class="muted small">Also: nanomaterials, IoT &amp; wireless sensor networks, PCB and hardware integration, sustainable electronics.</p>
     </div>
   </div>
+</section>
 
-  <div class="signal-divider" aria-hidden="true">
-    <svg viewBox="0 0 1180 56" preserveAspectRatio="none"><path class="signal-path" d="M0 28 L200 28 L220 8 L240 48 L260 28 L1180 28"/></svg>
-  </div>
-
-  <!-- ==================== PROJECTS ==================== -->
-  <section id="projects" class="section">
-    <div class="container">
-      <div class="section-head reveal">
+<!-- EXPERIENCE -->
+<section id="experience" class="block">
+  <div class="wrap side">
+    <h2>Research experience</h2>
+    <div>
+    <ol class="rows timeline">
+      <li class="now">
+        <span class="when">Jun 2026 – present</span>
         <div>
-          <div class="eyebrow">INNOVATION LOG</div>
-          <h2>Engineering Projects</h2>
+          <h3>Research Intern (Remote)</h3>
+          <p class="where">Insight Centre for Data Analytics, University of Galway, Ireland</p>
+          <p class="guide">Guide: Dr. Saeed Hamood Alsamhi, Senior Research Fellow</p>
+          <p>Developing a multi-agent AI framework for real-time air-quality monitoring and environmental risk assessment.</p>
         </div>
-        <p class="lede">Nine field-tested builds spanning IoT robotics, embedded security, applied ML and semiconductor characterization — each grown out of a real lab problem.</p>
-      </div>
-
-      <div class="projects-grid gsap-stagger">
-
-        <!-- Project 1 -->
-        <article class="proj-card">
-          <div class="proj-index"><span class="proj-icon"><svg viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="2"/><circle cx="9.5" cy="13.5" r="1" fill="currentColor" stroke="none"/><circle cx="14.5" cy="13.5" r="1" fill="currentColor" stroke="none"/><line x1="12" y1="8" x2="12" y2="4"/><circle cx="12" cy="3" r="1" fill="currentColor" stroke="none"/></svg></span>P01 · IOT ROBOTICS</div>
-          <div class="proj-head">
-            <h3>IoT-Based Smart Agro Robot for Precise Agriculture</h3>
-            <button class="icon-btn tts-btn" data-target="desc-1" aria-label="Read description aloud"><i class="fa-solid fa-volume-high"></i></button>
-          </div>
-          <div class="proj-gallery">
-            <button data-lightbox aria-label="Open image: IoT Smart Agro Robot"><img src="assets/img/agro1.jpeg" data-full="assets/img/agro1.jpeg" alt="IoT Smart Agro Robot" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: App interface"><img src="assets/img/agro2.jpeg" data-full="assets/img/agro2.jpeg" alt="App interface for agro robot" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Sensors"><img src="assets/img/agro3.jpeg" data-full="assets/img/agro3.jpeg" alt="Sensor array" loading="lazy" width="360" height="270"></button>
-          </div>
-          <div class="proj-body" id="desc-1">
-            <p><strong>Problem —</strong> Manual farming leads to excessive labor and inefficient resource use.</p>
-            <p><strong>Solution —</strong> Autonomous ESP32 robot for field monitoring (moisture, pH, NPK) with real-time Blynk cloud visualization.</p>
-            <div class="proj-stack">
-              <span class="tag">ESP32</span><span class="tag">IoT</span><span class="tag">Blynk</span><span class="tag">Robotics</span>
-            </div>
-            <p class="proj-origin"><strong>Lab origin —</strong> Ni LabVIEW and Industrial Automation Lab, NIST University, India — under Dr. Kunjabihari Swain, Associate Professor, Department of Electrical Engineering.</p>
-          </div>
-        </article>
-
-        <!-- Project 2 -->
-        <article class="proj-card">
-          <div class="proj-index"><span class="proj-icon"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>P02 · EMBEDDED SECURITY</div>
-          <div class="proj-head">
-            <h3>Knock Pattern Authentication Smart Door System</h3>
-            <button class="icon-btn tts-btn" data-target="desc-2" aria-label="Read description aloud"><i class="fa-solid fa-volume-high"></i></button>
-          </div>
-          <div class="proj-gallery">
-            <button data-lightbox aria-label="Open image: Smart lock"><img src="assets/img/21.jpeg" data-full="assets/img/21.jpeg" alt="Smart lock hardware" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Piezo sensor"><img src="assets/img/22.jpeg" data-full="assets/img/22.jpeg" alt="Piezo sensor" loading="lazy" width="360" height="270"></button>
-          </div>
-          <div class="proj-body" id="desc-2">
-            <p><strong>Problem —</strong> Biometric systems are costly and power-hungry.</p>
-            <p><strong>Solution —</strong> Piezo-based pattern recognition system for secure, low-power, gesture-based access control.</p>
-            <div class="proj-stack">
-              <span class="tag">Embedded C</span><span class="tag">Pattern Recognition</span><span class="tag">Security</span>
-            </div>
-            <p class="proj-origin"><strong>Lab origin —</strong> NIST University — under Dr. Sandipan Mallik, Professor, Department of Electronics &amp; Communication Engineering.</p>
-          </div>
-        </article>
-
-        <!-- Project 3 -->
-        <article class="proj-card">
-          <div class="proj-index"><span class="proj-icon"><svg viewBox="0 0 24 24"><path d="M7 16a4 4 0 1 1 1-7.9A5 5 0 0 1 18 11a3.5 3.5 0 0 1-1 5H7z"/><path d="M12 16v4"/></svg></span>P03 · APPLIED ML</div>
-          <div class="proj-head">
-            <h3>Intelligent IoT &amp; ML Smart Irrigation Forecasting</h3>
-            <button class="icon-btn tts-btn" data-target="desc-3" aria-label="Read description aloud"><i class="fa-solid fa-volume-high"></i></button>
-          </div>
-          <div class="proj-gallery">
-            <button data-lightbox aria-label="Open image: ML graphics"><img src="assets/img/31.jpeg" data-full="assets/img/31.jpeg" alt="Machine learning graphics" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Forecast data"><img src="assets/img/32.jpeg" data-full="assets/img/32.jpeg" alt="Forecast data" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Field setup"><img src="assets/img/33.jpeg" data-full="assets/img/33.jpeg" alt="Field setup" loading="lazy" width="360" height="270"></button>
-          </div>
-          <div class="proj-body" id="desc-3">
-            <p><strong>Problem —</strong> Unpredictable weather causes water wastage.</p>
-            <p><strong>Solution —</strong> Predictive system using Random Forest / XGBoost to forecast soil moisture and optimize irrigation.</p>
-            <div class="proj-stack">
-              <span class="tag">Machine Learning</span><span class="tag">IoT</span><span class="tag">Python</span><span class="tag">Cloud Analytics</span>
-            </div>
-            <p class="proj-origin"><strong>Institution —</strong> IISER Berhampur (MoE, Government of India) — under Dr. Anabik Pal, Assistant Professor, Department of Computer Science.</p>
-          </div>
-        </article>
-
-        <!-- Project 4 -->
-        <article class="proj-card">
-          <div class="proj-index"><span class="proj-icon"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><line x1="14.5" y1="14.5" x2="20" y2="20"/></svg></span>P04 · ENVIRONMENTAL SENSING</div>
-          <div class="proj-head">
-            <h3>Portable Microplastic Detection Device</h3>
-            <button class="icon-btn tts-btn" data-target="desc-4" aria-label="Read description aloud"><i class="fa-solid fa-volume-high"></i></button>
-          </div>
-          <div class="proj-gallery">
-            <button data-lightbox aria-label="Open image: Device prototype"><img src="assets/img/41.jpeg" data-full="assets/img/41.jpeg" alt="Device prototype" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Fluorescence"><img src="assets/img/42.jpeg" data-full="assets/img/42.jpeg" alt="UV fluorescence imaging" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: AI analysis"><img src="assets/img/43.jpeg" data-full="assets/img/43.jpeg" alt="AI analysis interface" loading="lazy" width="360" height="270"></button>
-          </div>
-          <div class="proj-body" id="desc-4">
-            <p><strong>Problem —</strong> Lab detection of microplastics is slow and expensive.</p>
-            <p><strong>Solution —</strong> Raspberry Pi-based device using UV fluorescence and AI for sub-minute field analysis.</p>
-            <div class="proj-stack">
-              <span class="tag">Raspberry Pi</span><span class="tag">Computer Vision</span><span class="tag">UV Imaging</span>
-            </div>
-            <p class="proj-origin"><strong>Lab origin —</strong> NIST University — under Dr. Sandipan Mallik, Professor, Department of Electronics &amp; Communication Engineering.</p>
-          </div>
-        </article>
-
-        <!-- Project 5 -->
-        <article class="proj-card">
-          <div class="proj-index"><span class="proj-icon"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1"/><line x1="9" y1="3" x2="9" y2="7"/><line x1="15" y1="3" x2="15" y2="7"/><line x1="9" y1="17" x2="9" y2="21"/><line x1="15" y1="17" x2="15" y2="21"/><line x1="3" y1="9" x2="7" y2="9"/><line x1="3" y1="15" x2="7" y2="15"/><line x1="17" y1="9" x2="21" y2="9"/><line x1="17" y1="15" x2="21" y2="15"/></svg></span>P05 · SEMICONDUCTOR</div>
-          <div class="proj-head">
-            <h3>ML-Based Wafer Defect Detection System</h3>
-            <button class="icon-btn tts-btn" data-target="desc-5" aria-label="Read description aloud"><i class="fa-solid fa-volume-high"></i></button>
-          </div>
-          <div class="proj-gallery">
-            <button data-lightbox aria-label="Open image: Wafer"><img src="assets/img/51.jpeg" data-full="assets/img/51.jpeg" alt="Semiconductor wafer" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Defect map"><img src="assets/img/52.jpeg" data-full="assets/img/52.jpeg" alt="Defect map" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Interface"><img src="assets/img/53.jpeg" data-full="assets/img/53.jpeg" alt="Detection interface" loading="lazy" width="360" height="270"></button>
-          </div>
-          <div class="proj-body" id="desc-5">
-            <p><strong>Problem —</strong> Manual wafer inspection is error-prone.</p>
-            <p><strong>Solution —</strong> ML model classifying defects based on thickness, bow and resistivity parameters.</p>
-            <div class="proj-stack">
-              <span class="tag">Semiconductor</span><span class="tag">Machine Learning</span><span class="tag">Yield Analysis</span>
-            </div>
-            <p class="proj-origin"><strong>Collaborator —</strong> V. Someswar Rao, College of Semiconductor Device Research, NTHU, Taiwan.</p>
-          </div>
-        </article>
-
-        <!-- Project 6 -->
-        <article class="proj-card">
-          <div class="proj-index"><span class="proj-icon"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><line x1="4" y1="10" x2="20" y2="10"/><line x1="4" y1="16" x2="20" y2="16"/><line x1="12" y1="4" x2="12" y2="20"/></svg></span>P06 · TOOLING</div>
-          <div class="proj-head">
-            <h3>Excel Row-Column Extractor Tool</h3>
-            <button class="icon-btn tts-btn" data-target="desc-6" aria-label="Read description aloud"><i class="fa-solid fa-volume-high"></i></button>
-          </div>
-          <div class="proj-gallery">
-            <button data-lightbox aria-label="Open image: Code"><img src="assets/img/61.jpeg" data-full="assets/img/61.jpeg" alt="Python code" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Excel data"><img src="assets/img/62.jpeg" data-full="assets/img/62.jpeg" alt="Excel data sheet" loading="lazy" width="360" height="270"></button>
-          </div>
-          <div class="proj-body" id="desc-6">
-            <p><strong>Problem —</strong> Manual data extraction from large lab sheets is tedious.</p>
-            <p><strong>Solution —</strong> Python tool for automated parsing and specific row/column extraction.</p>
-            <div class="proj-stack">
-              <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Automation</span>
-            </div>
-            <p class="proj-origin"><strong>Client —</strong> Dr. Chandreswar Mahata, Dongguk University, Republic of Korea.</p>
-          </div>
-        </article>
-
-        <!-- Project 7 -->
-        <article class="proj-card">
-          <div class="proj-index"><span class="proj-icon"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h5v17H6a2 2 0 0 0-2 2z"/><path d="M20 5a2 2 0 0 0-2-2h-5v17h5a2 2 0 0 1 2 2z"/></svg></span>P07 · TOOLING</div>
-          <div class="proj-head">
-            <h3>Reference-to-RIS Converter Tool</h3>
-            <button class="icon-btn tts-btn" data-target="desc-7" aria-label="Read description aloud"><i class="fa-solid fa-volume-high"></i></button>
-          </div>
-          <div class="proj-gallery">
-            <button data-lightbox aria-label="Open image: Citation manager"><img src="assets/img/71.jpeg" data-full="assets/img/71.jpeg" alt="Citation manager" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Research paper"><img src="assets/img/72.jpeg" data-full="assets/img/72.jpeg" alt="Research paper" loading="lazy" width="360" height="270"></button>
-          </div>
-          <div class="proj-body" id="desc-7">
-            <p><strong>Problem —</strong> Formatting citations for managers like Mendeley is time-consuming.</p>
-            <p><strong>Solution —</strong> Python utility converting text references to .RIS format automatically.</p>
-            <div class="proj-stack">
-              <span class="tag">Python</span><span class="tag">Regex</span><span class="tag">Mendeley</span>
-            </div>
-            <p class="proj-origin"><strong>Client —</strong> Dr. Sandipan Mallik, Professor, Department of ECE, NIST University, India.</p>
-          </div>
-        </article>
-
-        <!-- Project 8 -->
-        <article class="proj-card">
-          <div class="proj-index"><span class="proj-icon"><svg viewBox="0 0 24 24"><polygon points="12,3 20,8 20,16 12,21 4,16 4,8"/><line x1="12" y1="3" x2="12" y2="21"/></svg></span>P08 · MATERIALS SCIENCE</div>
-          <div class="proj-head">
-            <h3>Physics-Guided ML for Crystallinity Classification using XRD Data</h3>
-            <button class="icon-btn tts-btn" data-target="desc-8" aria-label="Read description aloud"><i class="fa-solid fa-volume-high"></i></button>
-          </div>
-          <div class="proj-gallery">
-            <button data-lightbox aria-label="Open image: XRD pattern"><img src="assets/img/81.jpeg" data-full="assets/img/81.jpeg" alt="XRD pattern" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Lab"><img src="assets/img/82.jpeg" data-full="assets/img/82.jpeg" alt="Materials lab" loading="lazy" width="360" height="270"></button>
-          </div>
-          <div class="proj-body" id="desc-8">
-            <p><strong>Problem —</strong> Manual interpretation of XRD patterns is slow.</p>
-            <p><strong>Solution —</strong> ML model to identify crystalline structures and material phases from XRD data.</p>
-            <div class="proj-stack">
-              <span class="tag">Materials Science</span><span class="tag">ML</span><span class="tag">Python</span>
-            </div>
-            <p class="proj-origin"><strong>Collaborator —</strong> V. Someswar Rao, College of Semiconductor Device Research, NTHU, Taiwan.</p>
-          </div>
-        </article>
-
-        <!-- Project 9 -->
-        <article class="proj-card">
-          <div class="proj-index"><span class="proj-icon"><svg viewBox="0 0 24 24"><path d="M6 20C6 10 12 4 20 4c0 8-6 14-14 14z"/><line x1="6" y1="20" x2="12" y2="14"/></svg></span>P09 · SUSTAINABLE ELECTRONICS</div>
-          <div class="proj-head">
-            <h3>Development of a Sustainable Biodegradable PCB Substrate Using Bio-Waste Materials</h3>
-            <button class="icon-btn tts-btn" data-target="desc-9" aria-label="Read description aloud"><i class="fa-solid fa-volume-high"></i></button>
-          </div>
-          <div class="proj-gallery">
-            <button data-lightbox aria-label="Open image: Bio-PCB material"><img src="assets/img/92.jpeg" data-full="assets/img/92.jpeg" alt="Bio-PCB material" loading="lazy" width="360" height="270"></button>
-            <button data-lightbox aria-label="Open image: Fabrication process"><img src="assets/img/91.jpeg" data-full="assets/img/91.jpeg" alt="Fabrication process" loading="lazy" width="360" height="270"></button>
-          </div>
-          <div class="proj-body" id="desc-9">
-            <span class="proj-status ongoing">STATUS · ONGOING</span>
-            <p style="margin-top:12px;"><strong>Problem —</strong> Conventional PCB substrates (FR4) are non-biodegradable and contribute significantly to electronic waste.</p>
-            <p><strong>Solution —</strong> Developing a biodegradable PCB substrate using agricultural and fishery waste-based bio-composites for sustainable electronics.</p>
-            <div class="proj-stack">
-              <span class="tag">Green Electronics</span><span class="tag">Biomaterials</span><span class="tag">Composite Fabrication</span>
-            </div>
-            <p class="proj-origin"><strong>Lab origin —</strong> NIST University — under Dr. Sandipan Mallik, Professor, Department of Electronics &amp; Communication Engineering.</p>
-          </div>
-        </article>
-
-      </div>
+      </li>
+      <li>
+        <span class="when">May – Aug 2026</span>
+        <div>
+          <h3>Research Intern, Taiwan Experience Education Program (TEEP)</h3>
+          <p class="where">Dept. of Mechanical Engineering, Southern Taiwan University of Science and Technology</p>
+          <p class="guide">Guide: Dr. Nai-Shang Liou, Associate Professor</p>
+          <p>Applied embedded electronics and computer-based instrumentation to postharvest processing and the measurement of internal properties of biological materials.</p>
+        </div>
+      </li>
+      <li class="now">
+        <span class="when">Feb 2025 – present</span>
+        <div>
+          <h3>Research Assistant</h3>
+          <p class="where">Device Fabrication &amp; Characterization Lab, NIST University</p>
+          <p class="guide">Guide: Dr. Sandipan Mallik, Professor</p>
+          <p>AI-integrated wafer defect detection, XRD-based material classification and device analytics for semiconductor nanotechnology research.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">May – Jul 2025</span>
+        <div>
+          <h3>Summer Research Intern</h3>
+          <p class="where">IISER Berhampur</p>
+          <p class="guide">Guide: Dr. Anabik Pal, Assistant Professor</p>
+          <p>IoT- and ML-based smart-irrigation forecasting with cloud-based decision systems.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">Sep 2024 – Jan 2025</span>
+        <div>
+          <h3>Research Assistant</h3>
+          <p class="where">NI LabVIEW and Industrial Automation Lab, NIST University</p>
+          <p class="guide">Guide: Dr. Kunjabihari Swain, Associate Professor</p>
+          <p>Built embedded AI, IoT and automation systems for industrial and agricultural applications.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">Jul – Aug 2024</span>
+        <div>
+          <h3>Embedded Systems Intern</h3>
+          <p class="where">Central Tool Room &amp; Training Centre (CTTC) Bhubaneswar, MSME, Govt. of India (Indo-Danish Project)</p>
+          <p>PCB design, sensor interfacing and automation for an embedded-systems training project.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">Jun – Jul 2024</span>
+        <div>
+          <h3>Machine Learning Intern</h3>
+          <p class="where">NovaNectar Services Pvt. Ltd.</p>
+          <p>Contributed to the development and implementation of applied machine-learning projects.</p>
+        </div>
+      </li>
+    </ol>
     </div>
-  </section>
-
-  <div class="signal-divider" aria-hidden="true">
-    <svg viewBox="0 0 1180 56" preserveAspectRatio="none"><path class="signal-path" d="M0 28 L500 28 L520 10 L540 46 L560 22 L580 28 L1180 28"/></svg>
   </div>
+</section>
 
-  <!-- ==================== RESEARCH / PORTFOLIO ==================== -->
-  <section id="research" class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <div>
-          <div class="eyebrow">CAREER DOSSIER</div>
-          <h2>Research &amp; Portfolio</h2>
+<!-- PUBLICATIONS (same order and numbering as the CV) -->
+<section id="publications" class="block">
+  <div class="wrap side">
+    <h2>Publications &amp; patents</h2>
+    <div>
+    <div class="pub-group">
+      <h3 class="sub">Journal articles</h3>
+      <ol class="pubs">
+      <li><span class="num">[1]</span><p>S. Panda, <b>A. Jana</b>, M. Nahak, G. Singaravel, S. Mallik, K. Swain, “Waste Management and Circular Economy: A Comprehensive Review of AIoT Applications in Intelligent Waste Sorting, Data Analytics for Resource Recovery, and Sustainable Infrastructure Development,” <i>Next-Generation Computing Systems and Technologies</i>, 2026. DOI: <a href="https://doi.org/10.62762/NGCST.2026.790821" target="_blank" rel="noopener">10.62762/NGCST.2026.790821</a> <span class="status pub">Published</span></p></li>
+      <li><span class="num">[2]</span><p>M. Nahak, <b>A. Jana</b>, S. Panda, G. Singaravel, S. Mallik, K. Swain, “Energy-Efficient AIoT Solutions: A Critical Review of Power Consumption Models, Machine Learning-Based Energy Optimization, and Deployment Strategies for Sustainable IoT Networks,” <i>Next-Generation Computing Systems and Technologies</i>, 2026. DOI: <a href="https://doi.org/10.62762/NGCST.2026.276719" target="_blank" rel="noopener">10.62762/NGCST.2026.276719</a> <span class="status pub">Published</span></p></li>
+      <li><span class="num">[3]</span><p><b>A. Jana</b>, A. Pal, S. Mallik, K. Swain, “Field Validation of a Low-Cost IoT and Machine Learning Framework for Semi-Arid Smallholder Agriculture,” <i>International Journal of System Assurance Engineering and Management</i>, Springer Nature. <span class="status com">Communicated</span></p></li>
+      <li><span class="num">[4]</span><p>S. Mallik, <b>A. Jana</b>, K. Swain, P. Das, “Tempo-Invariant Knock-Pattern Authentication for Multi-User Door Access Control on an ESP32-S3 Edge Node.” <span class="status com">Communicated</span></p></li>
+      <li><span class="num">[5]</span><p>S. Mallik, S. Panda, J. K. Swain, M. Nahak, S. Naik, A. Shrivastava, S. Prusty, <b>A. Jana</b>, “SegroBin: An Edge-AI Smart Bin for Three-Stream Waste Segregation with Weight-Aware Incentive Logging and a Safety-Oriented Error Analysis.” <span class="status com">Communicated</span></p></li>
+      <li><span class="num">[6]</span><p>S. Mallik, <b>A. Jana</b>, B. R. Kumar, M. Tarun, K. Swain, T. Maharana, “SmartSense-MP: A Portable, Edge-AI-Enabled Fluorescence Imaging System for Rapid On-Site Screening and Quantification of Microplastics.” <span class="status com">Communicated</span></p></li>
+      </ol>
+    </div>
+    <div class="pub-group">
+      <h3 class="sub">Conference paper</h3>
+      <ol class="pubs">
+      <li><span class="num">[1]</span><p><b>A. Jana</b>, S. Mallik, “Physics-Constrained Cross-Modal Self-Supervised Learning for Chamber-Drift-Aware Virtual Metrology of Sputtered Semiconductor Thin Films,” <i>3rd International Conference on Advent Trends in Computational Intelligence and Communication Technologies (ICATCICT 2026)</i>. <span class="status acc">Accepted</span></p></li>
+      </ol>
+    </div>
+    <div class="pub-group">
+      <h3 class="sub">Book chapter</h3>
+      <ol class="pubs">
+      <li><span class="num">[1]</span><p><b>A. Jana</b>, S. Panda, G. S. Reddy, K. Swain, S. Mallik, P. Patra, “Sentinel Eye: Hybrid AI for Non-Invasive Anemia Detection Using Eye Scans, Symptoms, and History,” in S. Vyas, S. Khan, P. Patra, K. Cengiz (Eds.), <i>Intelligent Semantic Analysis for Healthcare</i>, Elsevier. DOI: <a href="https://doi.org/10.1016/B978-0-443-33512-9.00003-2" target="_blank" rel="noopener">10.1016/B978-0-443-33512-9.00003-2</a> <span class="status pub">Published</span></p></li>
+      </ol>
+    </div>
+    <div class="pub-group">
+      <h3 class="sub">Patents (India, published applications)</h3>
+      <ol class="pubs">
+      <li><span class="num">[1]</span><p><b>A. Jana</b>, M. Tarun, B. R. Kumar, K. Swain, T. Maharana, S. Mallik, “A Portable Analytical Device for In-situ Detection and Quantification of Microplastic Particles in Water Samples,” Application No. 202531123805, Indian Patent Office Journal No. 52/2025, 26 Dec. 2025.</p></li>
+      <li><span class="num">[2]</span><p><b>A. Jana</b>, S. S. Kumar, R. R. Padhi, K. Swain, P. Das, P. Patra, S. Mallik, “Acoustic Knock-Interval Authentication Lock With Non-Volatile Multi-User Storage,” Application No. 202531134045, Indian Patent Office Journal No. 04/2026, 23 Jan. 2026.</p></li>
+      </ol>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS: first the five listed in the CV (same order), then the others -->
+<section id="projects" class="block">
+  <div class="wrap">
+    <div class="proj-head">
+      <h2>Research &amp; technical projects</h2>
+      <p class="section-note">The first five are the projects listed in my CV. Select a photo to enlarge it.</p>
+    </div>
+    <div class="projects featured">
+      <article class="project cv">
+        <div class="shots">
+          <button class="shot main" data-full="assets/img/agro1.jpeg"><img src="assets/img/agro1.jpeg" alt="Smart agro robot" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/agro2.jpeg"><img src="assets/img/agro2.jpeg" alt="Agro robot app interface" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/agro3.jpeg"><img src="assets/img/agro3.jpeg" alt="Sensor array" loading="lazy"></button>
         </div>
-        <a href="https://drive.google.com/file/d/1rT94cGszWbxx-G6HhcR386bpUd5PgY1Y/view?usp=drivesdk" target="_blank" rel="noopener" class="btn btn-primary">
-          <i class="fa-solid fa-download"></i> Download Résumé
-        </a>
-      </div>
-
-      <!-- Academics -->
-      <div class="resume-block reveal">
-        <h3><i class="fa-solid fa-graduation-cap"></i> Academics</h3>
-        <div class="table-scroll">
-          <table class="data-table">
-            <thead><tr><th>Degree / Program</th><th>Institution</th><th>Duration</th><th>Focus</th></tr></thead>
-            <tbody>
-              <tr><td>B.Tech in Electronics &amp; Communication</td><td>NIST University</td><td>2023–2027</td><td>Semiconductor, Embedded Systems &amp; AI-ML</td></tr>
-              <tr><td>Intermediate (PCMB)</td><td>Mugberia Gangadhar High School</td><td>2021–2023</td><td>Science &amp; Math</td></tr>
-              <tr><td>Matriculation</td><td>Mugberia Gangadhar High School</td><td>2020–2021</td><td>Foundation</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div class="note-line"><i class="fa-solid fa-star"></i> Recipient of the Swami Vivekananda Merit-cum-Means Scholarship and the Central Sector Scholarship (MHRD).</div>
-      </div>
-
-      <!-- Research Interests -->
-      <div class="resume-block reveal">
-        <h3><i class="fa-solid fa-brain"></i> Research Interests</h3>
-        <div class="proj-stack">
-          <span class="tag">Semiconductor Device Fabrication</span>
-          <span class="tag">Nanotechnology &amp; Nanomaterials</span>
-          <span class="tag">Embedded Systems</span>
-          <span class="tag">IoT &amp; Wireless Sensor Networks</span>
-          <span class="tag">Artificial Intelligence &amp; Machine Learning</span>
-          <span class="tag">Edge Computing</span>
-          <span class="tag">PCB &amp; Hardware Integration</span>
-          <span class="tag">Smart Agriculture &amp; Environmental Sensing</span>
-        </div>
-      </div>
-
-      <!-- Research Experience -->
-      <div class="resume-block reveal">
-        <h3><i class="fa-solid fa-flask"></i> Research &amp; Internship Experience</h3>
-        <div class="timeline">
-          <div class="tl-item">
-            <h4>Insight Centre for Data Analytics, University of Galway, Ireland</h4>
-            <div class="role">Research Internship · Guide: Dr. Saeed Hamood Alsamhi</div>
-            <p class="desc">Multi-Agent AI Framework for Air Quality Monitoring and Environmental Risk Assessment.</p>
-            <span class="tl-date">JUN 2026 — Ongoing</span>
-          </div>  
-          <div class="tl-item">
-            <h4>Department of Mechanical Engineering, Southern Taiwan University of Science and Technology, Taiwan</h4>
-            <div class="role">Research Assistant Intern · Guide: Prof. Nai-Shang Liou</div>
-            <p class="desc">Application of computers and electronics for the postharvest process and measurement of internal properties of biological materials.</p>
-            <span class="tl-date">MAY 2026 — AUG 2026</span>
-          </div>
-          <div class="tl-item">
-            <h4>Device Fabrication &amp; Characterization Lab, NIST University</h4>
-            <div class="role">Research Assistant · Guide: Dr. Sandipan Mallik</div>
-            <p class="desc">AI-integrated wafer defect detection, XRD material classification, device analytics, nanotechnology &amp; nanoscience.</p>
-            <span class="tl-date">FEB 2025 — PRESENT</span>
-          </div>
-          <div class="tl-item">
-            <h4>Ni LabVIEW and Industrial Automation Lab, NIST University</h4>
-            <div class="role">Research Assistant · Guide: Dr. Kunjabihari Swain</div>
-            <p class="desc">Embedded AI, IoT and automation systems.</p>
-            <span class="tl-date">SEP 2024 — PRESENT</span>
-          </div>
-          <div class="tl-item">
-            <h4>Indian Institute of Science Education and Research (IISER) Berhampur</h4>
-            <div class="role">Summer Intern</div>
-            <p class="desc">IoT &amp; ML-based smart irrigation forecasting, cloud-based decision systems.</p>
-            <span class="tl-date">MAY 2025 — JUL 2025</span>
-          </div>
-          <div class="tl-item">
-            <h4>CTTC Bhubaneswar (MSME, Govt. of India)</h4>
-            <div class="role">Embedded Systems Intern</div>
-            <p class="desc">PCB design, sensor interfacing, and automation (Indo-Danish Project).</p>
-            <span class="tl-date">JUL 2024 — AUG 2024</span>
-          </div>
-          <div class="tl-item">
-            <h4>NovaNectar Services Pvt. Ltd.</h4>
-            <div class="role">Machine Learning Intern</div>
-            <p class="desc">Project development and implementation.</p>
-            <span class="tl-date">JUL 2024 — AUG 2024</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Awards -->
-      <div class="resume-block reveal">
-        <h3><i class="fa-solid fa-trophy"></i> Awards &amp; Achievements</h3>
-        <ul class="award-list">
-          <li><i class="fa-solid fa-medal" style="color:#e6c15c;"></i><span><strong>1st Prize</strong> — Research Paper Presentation, ISTE Sankalp 2025–26</span></li>
-          <li><i class="fa-solid fa-medal" style="color:#cd7f32;"></i><span><strong>3rd Prize</strong> — Product Development Presentation, NIST University</span></li>
-          <li><i class="fa-solid fa-medal" style="color:#c7c9cc;"></i><span><strong>2nd Prize</strong> — Poster Presentation, ISTE Sankalp 2024</span></li>
-          <li><i class="fa-solid fa-award" style="color:var(--copper);"></i><span><strong>Scholarship</strong> — Central Sector Scholarship (MHRD, Govt. of India)</span></li>
-          <li><i class="fa-solid fa-award" style="color:var(--copper);"></i><span><strong>Scholarship</strong> — Swami Vivekananda Scholarship (Govt. of West Bengal)</span></li>
+        <div class="proj-body">
+        <p class="meta"><span>IoT &amp; robotics</span><span>Aug 2024 – Jul 2025</span></p>
+        <h3>AI-enabled IoT smart agriculture system with autonomous agro-robot</h3>
+        <ul class="points">
+          <li>Built an ESP32-based agro-robot with soil-moisture, temperature, pH and NPK sensors for real-time field monitoring.</li>
+          <li>Implemented Random Forest, XGBoost and SARIMAX models with Blynk/cloud connectivity for predictive irrigation and water optimization.</li>
         </ul>
-      </div>
-
-      <!-- Certifications -->
-      <div class="resume-block reveal">
-        <h3><i class="fa-solid fa-certificate"></i> Certifications &amp; Courses</h3>
-        <div class="table-scroll">
-          <table class="data-table">
-            <thead><tr><th>Course</th><th>Organization</th><th>Duration</th></tr></thead>
-            <tbody>
-              <tr><td>Embedded Systems</td><td>CTTC Bhubaneswar (MSME, Govt. of India)</td><td>Jul–Aug 2024</td></tr>
-              <tr><td>IoT &amp; Electronics</td><td>Infosys Springboard</td><td>Feb 2024</td></tr>
-              <tr><td>Python Programming</td><td>E-Max Council for Vocational Training</td><td>Jul–Nov 2023</td></tr>
-              <tr><td>Mobile &amp; Smart Phone Repairing (Level 3)</td><td>WBSCTVESD</td><td>2022–2023</td></tr>
-            </tbody>
-          </table>
+        <p class="credit">Guides: Dr. Anabik Pal, Assistant Professor (IISER Berhampur) and Dr. Kunjabihari Swain, Associate Professor (NIST University)</p>
+        <ul class="tags"><li>ESP32</li><li>Blynk</li><li>XGBoost</li><li>SARIMAX</li></ul>
         </div>
-      </div>
-
-      <!-- Skills -->
-      <div class="resume-block reveal">
-        <h3><i class="fa-solid fa-toolbox"></i> Skills &amp; Technical Expertise</h3>
-        <div class="proj-stack">
-          <span class="tag">Semiconductor Devices</span><span class="tag">RF Sputtering Machine</span><span class="tag">Vacuum Evaporation Machine</span>
-          <span class="tag">IoT &amp; Embedded Systems</span><span class="tag">AI / ML</span><span class="tag">PCB Design</span>
-          <span class="tag">Python</span><span class="tag">MATLAB</span><span class="tag">Embedded C</span><span class="tag">HTML</span>
-          <span class="tag">ESP32</span><span class="tag">Raspberry Pi</span><span class="tag">Arduino</span><span class="tag">Proteus</span>
-          <span class="tag">EasyEDA</span><span class="tag">Blynk</span><span class="tag">Research Paper Writing</span><span class="tag">Patent Drafting</span>
+      </article>
+      <article class="project cv">
+        <div class="shots">
+          <button class="shot main" data-full="assets/img/41.jpeg"><img src="assets/img/41.jpeg" alt="Microplastic detector prototype" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/42.jpeg"><img src="assets/img/42.jpeg" alt="UV fluorescence imaging" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/43.jpeg"><img src="assets/img/43.jpeg" alt="Analysis interface" loading="lazy"></button>
         </div>
-      </div>
-
-      <!-- Publications -->
-      <div class="resume-block reveal">
-        <h3><i class="fa-solid fa-book-open"></i> Publications</h3>
-
-        <div class="pub-item">
-          <div class="pub-kind">Patent (India)</div>
-          <p class="pub-title">"A Portable Analytical Device for In-situ Detection and Quantification of Microplastic Particles in Water Samples"</p>
-          <p class="pub-meta">Atanu Jana, M. Tarun, Badal Ritesh Kumar, Kunjabihari Swain, Tapaswini Maharana, Sandipan Mallik — Indian Patent Office Journal No. 52/2025, dated 26 December 2025.</p>
-        </div>
-
-        <div class="pub-item">
-          <div class="pub-kind">Patent (India)</div>
-          <p class="pub-title">"Acoustic Knock-Interval Authentication Lock With Non-Volatile Multi-User Storage"</p>
-          <p class="pub-meta">Atanu Jana, S Sovan Kumar, Rohit Raj Padhi, Kunjabihari Swain, Palas Das, Priyadarsan Patra, Sandipan Mallik — Indian Patent Office Journal No. 04/2026, dated 23 January 2026.</p>
-        </div>
-
-        <div class="pub-item">
-          <div class="pub-kind">Book Chapter (Accepted)</div>
-          <p class="pub-title">"Sentinel Eye: Hybrid AI for Non-Invasive Anemia Detection Using Eye Scans, Symptoms, and History"</p>
-          <p class="pub-meta">S. Vyas, S. Khan, P. Patra, S. Korhan Cengiz (Eds.), <em>Intelligent Semantic Analysis for Healthcare</em>, Elsevier — Atanu Jana, S. Panda, G. S. Reddy, K. Swain, S. Mallik, P. Patra.</p>
-        </div>
-
-        <div class="pub-item">
-          <div class="pub-kind">Journal (Communicated)</div>
-          <p class="pub-title">"Field Validation of a Low-Cost IoT and Machine Learning Framework for Semi-Arid Smallholder Agriculture"</p>
-          <p class="pub-meta">International Journal of System Assurance Engineering and Management, Springer Nature Link — Atanu Jana, Anabik Pal, Sandipan Mallik, Kunjabihari Swain.</p>
-        </div>
-        <div class="pub-item">
-          <div class="pub-kind">Journal</div>
-          <p class="pub-title">"Waste Management and Circular Economy: A Comprehensive Review of AIoT Applications in Intelligent Waste Sorting, Data Analytics for Resource Recovery, and Sustainable Infrastructure Developmene"</p>
-          <p class="pub-meta">Next-Generation Computing Systems and Technologies, Snehal Panda, Atanu Jana, Manoswini Nahak, G. Singaravel, Sandipan Mallik, Kunjabihari Swain.</p>
-        </div>
-        <div class="pub-item">
-          <div class="pub-kind">Journal</div>
-          <p class="pub-title">"Energy-Efficient AIoT Solutions: A Critical Review of Power Consumption Models, Machine Learning-Based Energy Optimization, and Deployment Strategies for Sustainable IoT Networks"</p>
-          <p class="pub-meta">Next-Generation Computing Systems and Technologies,  Manoswini Nahak, Atanu Jana, Snehal Panda, G. Singaravel, Sandipan Mallik, Kunjabihari Swain.</p>
-        </div>
-      </div>
-
-      <!-- Workshops -->
-      <div class="resume-block reveal">
-        <h3><i class="fa-solid fa-calendar-days"></i> Workshops, Conferences &amp; Events</h3>
-        <ul class="workshop-list">
-          <li><i class="fa-solid fa-circle-check"></i><span>Project Expo @ NIST &amp; Army AD College Program (10/2025, Berhampur, India) — coordinated the event and demonstrated student innovation projects.</span></li>
-          <li><i class="fa-solid fa-circle-check"></i><span>IoT Workshop @ EHC-NIST (11/2024, Berhampur, India) — served as organizer, facilitating hands-on IoT learning for participants.</span></li>
-          <li><i class="fa-solid fa-circle-check"></i><span>Ideathon &amp; Circuit-A-Thon by EHC @ ISTE Sankalp 2025–26 (11/2025, Berhampur, India) — organized ideation and circuit design competitions promoting innovation and hands-on participation.</span></li>
-          <li><i class="fa-solid fa-circle-check"></i><span>Advanced Nanomaterials &amp; Nanodevices Workshop @ NIT Rourkela (03/2026, Rourkela, India) — gained exposure to nanomaterials, device architectures, and fabrication techniques.</span></li>
-          <li><i class="fa-solid fa-circle-check"></i><span>International Conference on Air Defense and Security (ICADS-26) (02/2026, Berhampur, India) — participated in IEEE conference focusing on AI-driven defense systems and cybersecurity.</span></li>
+        <div class="proj-body">
+        <p class="meta"><span>Environmental sensing</span><span>Sep – Nov 2025</span><span>Patent filed</span></p>
+        <h3>Portable analytical device for detection and quantification of microplastics in water</h3>
+        <ul class="points">
+          <li>Designed a portable Raspberry Pi–based detection device using Nile Red staining and UV-fluorescence imaging.</li>
+          <li>Achieved sub-1-minute on-device detection at roughly 100× lower cost than lab-based methods.</li>
         </ul>
-      </div>
-
-      <!-- Roles & Leadership -->
-      <div class="resume-block reveal">
-        <h3><i class="fa-solid fa-users"></i> Roles &amp; Leadership</h3>
-        <div class="roles-grid">
-          <div class="role-card"><h4>President &amp; Technical Head</h4><p>Electronics Hobby Club, NIST University</p></div>
-          <div class="role-card"><h4>Project Mentor &amp; Student Motivator</h4><p>Student Innovation &amp; Project Groups, NIST University</p></div>
+        <p class="credit">Guide: Dr. Sandipan Mallik, Professor (NIST University)</p>
+        <ul class="tags"><li>Raspberry Pi</li><li>OpenCV</li><li>fluorescence imaging</li></ul>
         </div>
-      </div>
-
-      <!-- Hobbies -->
-      <div class="resume-block reveal">
-        <h3><i class="fa-solid fa-palette"></i> Hobbies &amp; Personality</h3>
-        <div class="proj-stack">
-          <span class="tag"><i class="fa-solid fa-lightbulb"></i> Innovating &amp; prototyping hardware ideas</span>
-          <span class="tag"><i class="fa-solid fa-robot"></i> Exploring AI tools &amp; prompt engineering</span>
-          <span class="tag"><i class="fa-solid fa-music"></i> Listening to instrumental music</span>
-          <span class="tag"><i class="fa-solid fa-book"></i> Reading about semiconductor tech &amp; AI breakthroughs</span>
+      </article>
+      <article class="project cv">
+        <div class="shots">
+          <button class="shot main" data-full="assets/img/81.jpeg"><img src="assets/img/81.jpeg" alt="XRD pattern" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/82.jpeg"><img src="assets/img/82.jpeg" alt="Materials lab" loading="lazy"></button>
         </div>
-      </div>
-
-      <!-- Testimonials -->
-      <div class="testi-grid reveal">
-        <div class="testi-card">
-          <p class="quote">"Atanu demonstrates excellent initiative and deep understanding in semiconductor and embedded system research."</p>
-          <p class="cite">— Dr. Sandipan Mallik, Professor, NIST University</p>
+        <div class="proj-body">
+        <p class="meta"><span>Materials</span><span>Jan – Mar 2026</span></p>
+        <h3>Physics-guided ML for crystallinity classification using XRD data</h3>
+        <ul class="points">
+          <li>Developed a physics-guided Gaussian Process model for classifying semiconductor thin-film crystallinity from XRD data.</li>
+          <li>Integrated domain knowledge with probabilistic learning to improve accuracy, uncertainty estimation and interpretability.</li>
+        </ul>
+        <p class="credit">Guide: Dr. Sandipan Mallik, Professor (NIST University), with V. Someswar Rao (College of Semiconductor Research, NTHU, Taiwan)</p>
+        <ul class="tags"><li>Gaussian Processes</li><li>XRD analysis</li><li>Python</li></ul>
         </div>
-        <div class="testi-card">
-          <p class="quote">"His AI-integrated approach to practical hardware problems is innovative and industry-relevant."</p>
-          <p class="cite">— Dr. Kunjabihari Swain, Associate Professor, NIST University</p>
+      </article>
+      <article class="project cv">
+        <div class="shots">
+          <button class="shot main" data-full="assets/img/51.jpeg"><img src="assets/img/51.jpeg" alt="Semiconductor wafer" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/52.jpeg"><img src="assets/img/52.jpeg" alt="Wafer defect map" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/53.jpeg"><img src="assets/img/53.jpeg" alt="Detection interface" loading="lazy"></button>
         </div>
-          <div class="testi-card">
-          <p class="quote">"Atanu has shown strong motivation, research curiosity, and commitment toward developing AI-driven solutions for environmental sustainability."</p>
-          <p class="cite">— Dr. Saeed Hamood Alsamhi, Senior Research Fellow, University of Galway</p>
+        <div class="proj-body">
+        <p class="meta"><span>Semiconductor</span><span>Sep – Nov 2025</span></p>
+        <h3>Machine learning–based semiconductor wafer defect detection system</h3>
+        <ul class="points">
+          <li>Built an ML classification model using fabrication parameters (thickness, bow, resistivity) to detect wafer defects.</li>
+          <li>Generated automated defect maps with real-time visualization to reduce manual-inspection error.</li>
+        </ul>
+        <p class="credit">Guide: Dr. Sandipan Mallik, Professor (NIST University), with V. Someswar Rao (College of Semiconductor Research, NTHU, Taiwan)</p>
+        <ul class="tags"><li>Python</li><li>scikit-learn</li><li>yield analysis</li></ul>
         </div>
-      </div>
+      </article>
+      <article class="project cv">
+        <div class="shots">
+          <button class="shot main" data-full="assets/img/92.jpeg"><img src="assets/img/92.jpeg" alt="Bio-composite PCB material" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/91.jpeg"><img src="assets/img/91.jpeg" alt="Fabrication process" loading="lazy"></button>
+        </div>
+        <div class="proj-body">
+        <p class="meta"><span>Sustainable electronics</span><span>Feb 2026 – present</span></p>
+        <h3>Sustainable biodegradable PCB substrate using bio-waste materials</h3>
+        <ul class="points">
+          <li>Designing an eco-friendly PCB substrate from agricultural and fishery waste-based bio-composites.</li>
+          <li>Conducting composite design, fabrication, and preliminary mechanical and dielectric evaluation for low-power electronics.</li>
+        </ul>
+        <p class="credit">Guide: Dr. Sandipan Mallik, Professor (NIST University)</p>
+        <ul class="tags"><li>Biomaterials</li><li>composite fabrication</li></ul>
+        </div>
+      </article>
     </div>
-  </section>
 
-  <div class="signal-divider" aria-hidden="true">
-    <svg viewBox="0 0 1180 56" preserveAspectRatio="none"><path class="signal-path" d="M0 28 L700 28 L720 46 L740 10 L760 28 L1180 28"/></svg>
+    <h3 class="proj-sub">Other projects and research tools</h3>
+    <div class="projects others">
+      <article class="project">
+        <div class="shots">
+          <button class="shot main" data-full="assets/img/31.jpeg"><img src="assets/img/31.jpeg" alt="Forecasting model output" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/32.jpeg"><img src="assets/img/32.jpeg" alt="Forecast data" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/33.jpeg"><img src="assets/img/33.jpeg" alt="Field setup" loading="lazy"></button>
+        </div>
+        <p class="meta"><span>Applied ML</span><span>May – Jul 2025</span></p>
+        <h3>IoT &amp; ML smart-irrigation forecasting</h3>
+        <p>Forecasts soil moisture with Random Forest and XGBoost so irrigation can be scheduled ahead of weather swings rather than after them, with cloud-side decision logic.</p>
+        <p class="credit">Guide: Dr. Anabik Pal, IISER Berhampur</p>
+        <ul class="tags"><li>Python</li><li>Random Forest</li><li>cloud analytics</li></ul>
+      </article>
+      <article class="project">
+        <div class="shots">
+          <button class="shot main" data-full="assets/img/21.jpeg"><img src="assets/img/21.jpeg" alt="Knock-pattern smart lock hardware" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/22.jpeg"><img src="assets/img/22.jpeg" alt="Piezo sensor" loading="lazy"></button>
+        </div>
+        <p class="meta"><span>Embedded security</span><span>Patent filed</span></p>
+        <h3>Knock-pattern authentication door lock</h3>
+        <p>A low-power alternative to biometric locks: a piezo sensor reads knock intervals, matched tempo-invariantly against patterns for multiple users stored in non-volatile memory on an ESP32-S3.</p>
+        <p class="credit">Guide: Dr. Sandipan Mallik, NIST University</p>
+        <ul class="tags"><li>ESP32-S3</li><li>Embedded C</li><li>signal processing</li></ul>
+      </article>
+      <article class="project">
+        <div class="shots">
+          <button class="shot main" data-full="assets/img/61.jpeg"><img src="assets/img/61.jpeg" alt="Python code" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/62.jpeg"><img src="assets/img/62.jpeg" alt="Excel data sheet" loading="lazy"></button>
+        </div>
+        <p class="meta"><span>Research tooling</span></p>
+        <h3>Excel row/column extractor</h3>
+        <p>A Python tool that parses large lab spreadsheets and pulls out specific rows and columns, replacing a tedious manual step.</p>
+        <p class="credit">Built for Dr. Chandreswar Mahata, Dongguk University, Republic of Korea</p>
+        <ul class="tags"><li>Python</li><li>pandas</li></ul>
+      </article>
+      <article class="project">
+        <div class="shots">
+          <button class="shot main" data-full="assets/img/71.jpeg"><img src="assets/img/71.jpeg" alt="Citation manager" loading="lazy"></button>
+          <button class="shot" data-full="assets/img/72.jpeg"><img src="assets/img/72.jpeg" alt="Research paper" loading="lazy"></button>
+        </div>
+        <p class="meta"><span>Research tooling</span></p>
+        <h3>Reference-to-RIS converter</h3>
+        <p>Turns plain-text reference lists into .RIS files that import straight into Mendeley and other reference managers.</p>
+        <p class="credit">Built for Dr. Sandipan Mallik, NIST University</p>
+        <ul class="tags"><li>Python</li><li>regex</li></ul>
+      </article>
+    </div>
   </div>
+</section>
 
-  <!-- ==================== MARKETPLACE ==================== -->
-  <section id="marketplace" class="section">
-    <div class="container">
-      <div class="market-hero reveal">
-        <div class="eyebrow" style="justify-content:center; margin-bottom:14px;">SOLUTIONS MARKETPLACE</div>
-        <h2>Embedded Solutions Marketplace</h2>
-        <p>Hardware, multi-purpose analyzers and AI software available for purchase or licensing.</p>
-      </div>
+<!-- SKILLS -->
+<section id="skills" class="block">
+  <div class="wrap side">
+    <h2>Technical skills</h2>
+    <div>
+    <dl class="skills">
+      <dt>Programming</dt><dd>Python, MATLAB, Embedded C, HTML</dd>
+      <dt>Machine learning &amp; data</dt><dd>scikit-learn, XGBoost, Random Forest, OpenCV, NumPy, pandas, Jupyter, Google Colab</dd>
+      <dt>Embedded systems &amp; IoT</dt><dd>ESP32, Arduino, Raspberry Pi, Blynk IoT, ThingSpeak, sensors and instrumentation</dd>
+      <dt>EDA, simulation &amp; prototyping</dt><dd>Proteus, EasyEDA, TinkerCAD</dd>
+      <dt>Fabrication &amp; characterization</dt><dd>RF sputtering, vacuum evaporation, XRD analysis, wafer-level fabrication</dd>
+      <dt>Hardware &amp; circuit design</dt><dd>PCB design, circuit design, digital circuits, signal-processing hardware</dd>
+      <dt>Research &amp; IP</dt><dd>Research writing and documentation (Mendeley), patent drafting</dd>
+    </dl>
+    </div>
+  </div>
+</section>
 
-      <div class="ai-panel reveal">
-        <h3><i class="fa-solid fa-robot"></i> Custom Solution Inquiry</h3>
-        <p>Describe your engineering challenge below — I'll scope a custom embedded / AI solution for you.</p>
-        <div class="ai-input-group">
-          <label for="problem-textarea" class="sr-only" style="position:absolute; left:-9999px;">Describe your engineering problem</label>
-          <textarea id="problem-textarea" rows="3" placeholder="I need a device that detects water leakage in pipelines using pressure sensors…"></textarea>
-          <button id="ai-inquiry-btn" class="btn btn-primary" style="align-self:center;">
-            <i class="fa-solid fa-paper-plane"></i> Send Inquiry
-          </button>
+<!-- EDUCATION -->
+<section id="education" class="block">
+  <div class="wrap side">
+    <h2>Education</h2>
+    <div>
+    <ol class="rows">
+      <li>
+        <span class="when">2023 – 2027</span>
+        <div>
+          <h3>B.Tech, Electronics &amp; Communication Engineering</h3>
+          <p class="where">NIST University, Berhampur, Odisha</p>
+          <p>CGPA 7.83 / 10 (through 6th semester)</p>
         </div>
-      </div>
-
-      <div class="resume-block reveal market-table" style="padding:0; background:transparent; border:none;">
-        <div class="table-scroll">
-          <table class="data-table">
-            <thead><tr><th>Product / Solution</th><th>Price (Approx.)</th><th>Action</th></tr></thead>
-            <tbody>
-              <tr><td>IoT-Based Smart Agro Robot</td><td>₹5,999 (USD 68.20)</td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Inquiry: Agro Robot" class="btn btn-ghost btn-sm">Inquire</a></td></tr>
-              <tr><td>Knock Pattern Smart Door Access</td><td>₹1,999 (USD 22.73)</td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Inquiry: Smart Door" class="btn btn-ghost btn-sm">Inquire</a></td></tr>
-              <tr><td>Smart Irrigation Forecasting System</td><td>₹999 (USD 11.36)</td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Inquiry: Irrigation ML" class="btn btn-ghost btn-sm">Inquire</a></td></tr>
-              <tr><td>Portable Microplastic Detector (PORTA-MP)</td><td>₹15,000 (USD 170.66)</td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Inquiry: PORTA-MP" class="btn btn-ghost btn-sm">Inquire</a></td></tr>
-              <tr><td>Wafer Defect Detection ML System</td><td>₹2,500 (USD 28.44)</td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Inquiry: Wafer System" class="btn btn-ghost btn-sm">Inquire</a></td></tr>
-              <tr><td>Excel Row-Column Extractor Tool</td><td>₹1,500 (USD 17.07)</td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Inquiry: Excel Extractor" class="btn btn-ghost btn-sm">Inquire</a></td></tr>
-              <tr><td>Reference-to-RIS Converter</td><td>₹999 (USD 11.36)</td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Inquiry: RIS Converter" class="btn btn-ghost btn-sm">Inquire</a></td></tr>
-            </tbody>
-          </table>
+      </li>
+      <li>
+        <span class="when">2021 – 2023</span>
+        <div>
+          <h3>Intermediate, Science (PCMB)</h3>
+          <p class="where">Mugberia Gangadhar High School, Contai, West Bengal</p>
         </div>
+      </li>
+      <li>
+        <span class="when">2020 – 2021</span>
+        <div>
+          <h3>Matriculation</h3>
+          <p class="where">Mugberia Gangadhar High School, Contai, West Bengal</p>
+        </div>
+      </li>
+    </ol>
+    </div>
+  </div>
+</section>
+
+<!-- AWARDS + LEADERSHIP -->
+<section class="block">
+  <div class="wrap split">
+    <div>
+      <h2>Awards &amp; scholarships</h2>
+      <ul class="plain">
+        <li><b>1st Prize</b>, Research Paper Presentation — ISTE Sankalp 2025–26 (National Techno-Management Symposium)</li>
+        <li><b>2nd Prize</b>, Technical Poster Presentation (Cloud Computing Club) — ISTE Sankalp 2024</li>
+        <li><b>3rd Prize</b>, Product Development Presentation — NIST University 2025</li>
+        <li>Central Sector Scholarship, Dept. of Higher Education, Govt. of India (merit-based)</li>
+        <li>Swami Vivekananda Merit-cum-Means Scholarship, Govt. of West Bengal</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Leadership</h2>
+      <ul class="plain">
+        <li><b>President</b>, Electronics Hobby Club, NIST University — lead the club's technical projects and activities</li>
+        <li><b>Coordinator</b>, International Conference on Air Defense and Security (ICADS-26), IEEE</li>
+        <li><b>Organizer</b>, Ideathon &amp; Circuit-A-Thon, ISTE Sankalp 2025–26</li>
+        <li><b>Organizer</b>, IoT Workshop, EHC-NISTU (Nov 2024)</li>
+        <li><b>Project Mentor &amp; Student Motivator</b> for student innovation groups across campus</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTS + CERTS -->
+<section class="block">
+  <div class="wrap split">
+    <div>
+      <h2>Workshops &amp; events</h2>
+      <ul class="plain">
+        <li>Advanced Nanomaterials &amp; Nanodevices Workshop, NIT Rourkela (Mar 2026)</li>
+        <li>ICADS-26, IEEE International Conference on Air Defense and Security, Berhampur (Feb 2026) — coordinator</li>
+        <li>Project Expo, NIST &amp; Army AD College Program (Oct 2025) — coordinated and demonstrated student projects</li>
+        <li>Ideathon &amp; Circuit-A-Thon, ISTE Sankalp 2025–26 (Nov 2025) — organizer</li>
+        <li>IoT Workshop, EHC-NIST (Nov 2024) — organizer</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Certifications</h2>
+      <ul class="plain">
+        <li>Embedded Systems — CTTC Bhubaneswar, MSME (Jul–Aug 2024)</li>
+        <li>IoT &amp; Electronics — Infosys Springboard (Feb 2024)</li>
+        <li>Python Programming — E-Max Council for Vocational Training (Jul–Nov 2023)</li>
+        <li>Mobile &amp; Smart Phone Repairing, Level 3 — WBSCTVESD (2022–23)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- WORDS FROM SUPERVISORS -->
+<section class="block">
+  <div class="wrap">
+    <h2>From my supervisors</h2>
+    <div class="quotes">
+      <blockquote>
+        <p>“Atanu demonstrates excellent initiative and deep understanding in semiconductor and embedded system research.”</p>
+        <footer>Dr. Sandipan Mallik, Professor, NIST University</footer>
+      </blockquote>
+      <blockquote>
+        <p>“His AI-integrated approach to practical hardware problems is innovative and industry-relevant.”</p>
+        <footer>Dr. Kunjabihari Swain, Associate Professor, NIST University</footer>
+      </blockquote>
+      <blockquote>
+        <p>“Atanu has shown strong motivation, research curiosity, and commitment toward developing AI-driven solutions for environmental sustainability.”</p>
+        <footer>Dr. Saeed Hamood Alsamhi, Senior Research Fellow, University of Galway</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- BUILDS -->
+<section id="builds" class="block">
+  <div class="wrap">
+    <h2>Builds available on request</h2>
+    <p class="muted section-note">Several of the projects above can be built or licensed for labs, students and small teams. Prices are approximate; write to me with what you need.</p>
+    <div class="table-wrap">
+      <table class="price">
+        <thead><tr><th>Build</th><th>Approx. price</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Portable microplastic detector (PORTA-MP)</td><td>₹15,000 <span class="muted">(~US$171)</span></td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Enquiry%3A%20PORTA-MP">Enquire</a></td></tr>
+          <tr><td>IoT smart agro robot</td><td>₹5,999 <span class="muted">(~US$68)</span></td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Enquiry%3A%20Agro%20robot">Enquire</a></td></tr>
+          <tr><td>Wafer defect detection ML system</td><td>₹2,500 <span class="muted">(~US$28)</span></td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Enquiry%3A%20Wafer%20defect%20system">Enquire</a></td></tr>
+          <tr><td>Knock-pattern smart door access</td><td>₹1,999 <span class="muted">(~US$23)</span></td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Enquiry%3A%20Knock%20lock">Enquire</a></td></tr>
+          <tr><td>Excel row/column extractor</td><td>₹1,500 <span class="muted">(~US$17)</span></td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Enquiry%3A%20Excel%20extractor">Enquire</a></td></tr>
+          <tr><td>Smart irrigation forecasting system</td><td>₹999 <span class="muted">(~US$11)</span></td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Enquiry%3A%20Irrigation%20forecasting">Enquire</a></td></tr>
+          <tr><td>Reference-to-RIS converter</td><td>₹999 <span class="muted">(~US$11)</span></td><td><a href="mailto:atanu.jana.research@gmail.com?subject=Enquiry%3A%20RIS%20converter">Enquire</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="small muted">Need something custom — a sensor node, a data pipeline, an ML model for lab data? Email me a short description of the problem.</p>
+  </div>
+</section>
+
+<!-- REFERENCES -->
+<section id="references" class="block">
+  <div class="wrap side">
+    <h2>References</h2>
+    <div>
+    <div class="refs">
+      <div>
+        <h3>Dr. Sandipan Mallik</h3>
+        <p>Professor, Dept. of Electronics &amp; Communication Engineering<br>NIST University, India</p>
+        <p><a href="mailto:sandipan@nist.edu">sandipan@nist.edu</a></p>
+      </div>
+      <div>
+        <h3>Dr. Saeed Hamood Alsamhi</h3>
+        <p>Senior Research Fellow, Insight Centre for Data Analytics<br>University of Galway, Ireland</p>
+        <p><a href="mailto:saeed.alsamhi@insight-centre.org">saeed.alsamhi@insight-centre.org</a></p>
       </div>
     </div>
-  </section>
+    </div>
+  </div>
+</section>
 
 </main>
 
-<!-- ==================== FOOTER / CONTACT ==================== -->
-<footer class="site-footer" id="contact">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <h2>AJ · ENGINEERING</h2>
-        <p>Bridging the gap between hardware and artificial intelligence. Building smart, scalable and efficient solutions for a connected world.</p>
-        <div class="footer-socials">
-          <a href="https://www.linkedin.com/in/atanu1108" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="mailto:atanu.jana.research@gmail.com" class="social-btn" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-          <a href="https://orcid.org/0009-0007-7192-2343" target="_blank" rel="noopener" class="social-btn" aria-label="ORCID"><i class="fa-brands fa-orcid"></i></a>
-        </div>
-      </div>
-
-      <div class="footer-col">
-        <h3>Quick Links</h3>
-        <ul>
-          <li><a href="#projects"><i class="fa-solid fa-chevron-right"></i> Engineering Projects</a></li>
-          <li><a href="#research"><i class="fa-solid fa-chevron-right"></i> Research Portfolio</a></li>
-          <li><a href="#marketplace"><i class="fa-solid fa-chevron-right"></i> Solutions Marketplace</a></li>
-          <li><a href="https://drive.google.com/file/d/11wegBCaayVXsG9qYi0n7Z8ZLG1jOsaU4/view?usp=sharing" target="_blank" rel="noopener"><i class="fa-solid fa-chevron-right"></i> Download Résumé</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-col">
-        <h3>Connect</h3>
-        <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><span>atanu.jana.research@gmail.com</span></div>
-        <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Department of ECE, NIST University, India</span></div>
-      </div>
+<footer id="contact" class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <h2>Get in touch</h2>
+      <p>I'm happy to hear about research positions, collaborations, or a problem you think a small piece of hardware could solve.</p>
     </div>
-
-    <div class="footer-bottom">
-      <p>&copy; <span id="year">2026</span> Atanu Jana. All rights reserved.</p>
-      <p>Engineered with <span style="color:var(--signal);">Human Intelligence</span> &amp; <span style="color:var(--copper);">AI</span></p>
-    </div>
+    <ul class="contact">
+      <li><span>Email</span><a href="mailto:atanu.jana.research@gmail.com">atanu.jana.research@gmail.com</a></li>
+      <li><span>Phone</span><a href="tel:+918700220071">+91 87002 20071</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/atanu1108" target="_blank" rel="noopener">in/atanu1108</a></li>
+      <li><span>ORCID</span><a href="https://orcid.org/0009-0007-7192-2343" target="_blank" rel="noopener">0009-0007-7192-2343</a></li>
+      <li><span>Based in</span>Contai, West Bengal, and NIST University, Berhampur</li>
+    </ul>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>© <span id="year">2026</span> Atanu Jana</p>
+    <p><a href="#about">Back to top ↑</a></p>
   </div>
 </footer>
 
-<!-- Toast -->
-<div id="toast" class="toast" role="status" aria-live="polite">
-  <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
-  <span id="toast-msg">Notification</span>
+<a href="#about" class="to-top" id="to-top" aria-label="Back to top">↑</a>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close">×</button>
+  <img id="lightbox-img" src="" alt="">
 </div>
 
-<!-- Lightbox -->
-<div id="lightbox" class="lightbox" aria-hidden="true">
-  <button id="lightbox-close" class="lightbox-close" aria-label="Close image"><i class="fa-solid fa-xmark"></i></button>
-  <img id="lightbox-img" src="" alt="" />
-</div>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
 <script src="js/main.js" defer></script>
 </body>
 </html>
